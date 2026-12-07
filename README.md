@@ -1,0 +1,1 @@
+# amazon-product-details-scraper-assets
