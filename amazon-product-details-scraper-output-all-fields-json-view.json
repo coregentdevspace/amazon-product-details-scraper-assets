@@ -1,0 +1,5425 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B08KT2Z93D:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B08KT2Z93D:us:default:default",
+    "asin": "B08KT2Z93D",
+    "requestedAsin": "B08KT2Z93D",
+    "parentAsin": "B0HLD99648",
+    "url": "https://www.amazon.com/dp/B08KT2Z93D",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Phoenix 85001",
+    "observedAt": "2026-12-07T10:58:30.960Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "eos Shea Better Body Lotion- Vanilla Cashmere, 24-Hour Moisture, 16 fl oz",
+    "brand": "eos",
+    "manufacturer": "AmazonUs/EOSAW",
+    "category": "Lotions",
+    "categoryPath": [
+      "Beauty & Personal Care",
+      "Skin Care",
+      "Body",
+      "Moisturizers",
+      "Lotions"
+    ],
+    "currentPrice": 9.97,
+    "listPrice": 10.99,
+    "currency": "USD",
+    "priceRaw": "$9.97 with 9 percent savings",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.7,
+    "ratingsCount": 96097,
+    "boughtInPastMonth": "100K+ bought in past month",
+    "isAmazonChoice": true,
+    "bestSellerRanks": [
+      {
+        "rank": 1,
+        "category": "Beauty & Personal Care"
+      },
+      {
+        "rank": 1,
+        "category": "Body Lotions"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/41bIyjkznyL._SY300_SX300_QL70_FMwebp_.jpg",
+      "https://m.media-amazon.com/images/I/717UE93EdGL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61qmhS2ExFL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81PLCyuF8yL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71WgrEbAjNL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71ktIwsTU1L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/810E3POtxPL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71HFXlV4RFL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61iWeCrq2VL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71kQ-aAbnJL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71aUeiAbhuL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71zatyVnKJL._SL1500_.jpg"
+    ],
+    "featureBullets": [
+      "24-HOUR DEEP HYDRATION: This scented moisturizing lotion delivers long-lasting hydration to relieve dry skin, leaving your whole body feeling smooth, radiant, and deeply replenished.",
+      "SHEA BUTTER MOISTURE BARRIER: Powered by our nutrient-rich blend of 7 oils and butters, including wild-harvested shea butter and protective Vitamin E, to soften skin and lock in moisture.",
+      "FAST-ABSORBING NON-GREASY FORMULA: A lightweight daily body moisturizer that glides on smoothly and absorbs instantly into the skin without leaving a heavy, sticky, or greasy residue.",
+      "INTOXICATING VANILLA CASHMERE SCENT: Wraps your skin in the internet's favorite gourmand fragrance featuring sensory notes of whipped vanilla, cozy caramel, and soft musk.",
+      "DERMATOLOGIST RECOMMENDED: Dermatologist-tested, hypoallergenic, and completely free of parabens, phthalates, and gluten. Cruelty-free and designed for your daily self-care routine."
+    ],
+    "specifications": {
+      "Brand Name": "eos",
+      "Age Range Description": "Adult",
+      "Skin Type": "All, Combination, Dry, Normal, Sensitive",
+      "Number of Items": "1",
+      "Item Form": "Lotion",
+      "Target Use Body Part": "Body",
+      "Product Benefits": "Hydrating, Moisturizing, Nourishing, Softening, Soothing",
+      "Specific Uses For Product": "Chafing, Dryness",
+      "Country as Labeled": "United States",
+      "Model Name": "Shea Better Body Lotion 24-Hour Moisture Skin Care",
+      "Container Type": "Bottle",
+      "Recommended Uses For Product": "Dryness",
+      "Skin Care Application Time": "Anytime",
+      "UPC": "840044714668 840044707011",
+      "Global Trade Identification Number": "00840044707011",
+      "Item Highlight": "Natural Shea Butter & Oil, Whipped Vanilla & Caramel, Lasting Hydration, 100% Vegan & Cruelty-Free, Apply to Dry Skin",
+      "Item Type Name": "Body Lotion",
+      "Manufacturer": "AmazonUs/EOSAW",
+      "Model Number": "2040701",
+      "Manufacturer Part Number": "FJFIEJFOK2148",
+      "Item Volume": "16 fluid ounces",
+      "Item Dimensions": "3.9 x 1.8 x 8 inches",
+      "Unit Count": "16 Fluid Ounces",
+      "Item Weight": "16 ounces",
+      "Active Ingredients": "capric carbonate,glycerin",
+      "Special Ingredients": "Glycerin, Shea Butter",
+      "Material Type Free": "Gluten Free, Paraben Free, Phthalate Free",
+      "Material Features": "Cruelty Free, Natural, Vegan",
+      "Other Special Features of the Product": "Aromatherapy, Hypoallergenic, Lightweight",
+      "Scent Name": "Vanilla Cashmere"
+    },
+    "variants": [
+      {
+        "asin": "B0D466J46H",
+        "dimensions": {
+          "scent": "Strawberry Dream",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0FYKL31YY",
+        "dimensions": {
+          "scent": "Cocoa Cashmere",
+          "size": "16 Fl Oz (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0C7WTPT64",
+        "dimensions": {
+          "scent": "Sensitive Skin - Fragrance Free",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZGRCBY4",
+        "dimensions": {
+          "scent": "Fresh & Cozy",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HHKVXT99",
+        "dimensions": {
+          "scent": "Toasted Marshmallow",
+          "size": "16 Fl Oz (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CYBSLF5B",
+        "dimensions": {
+          "scent": "Vanilla Cashmere",
+          "size": "8 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CTGCMLYM",
+        "dimensions": {
+          "scent": "Cocoa Cashmere",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B08KT2Z93D",
+        "dimensions": {
+          "scent": "Vanilla Cashmere",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": true
+      },
+      {
+        "asin": "B0FBZBXBYB",
+        "dimensions": {
+          "scent": "Vanilla Cashmere",
+          "size": "2.5 Fl Oz (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0GSB5J2N7",
+        "dimensions": {
+          "scent": "Whipped Shea & Sugar",
+          "size": "2.5 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0H3QQGL9M",
+        "dimensions": {
+          "scent": "Sparkling Amber",
+          "size": "2.5 Fl Oz (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B08KT5HM98",
+        "dimensions": {
+          "scent": "Coconut Waters",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0FYKJDMKV",
+        "dimensions": {
+          "scent": "Peppermint Cashmere",
+          "size": "2.5 Fl Oz (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HHLH5QCD",
+        "dimensions": {
+          "scent": "Pumpkin Chai",
+          "size": "16 Fl Oz (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0FBZ79S5L",
+        "dimensions": {
+          "scent": "Fresh & Cozy",
+          "size": "2.5 Fl Oz (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0GSBHCYKG",
+        "dimensions": {
+          "scent": "Sparkling Amber",
+          "size": "2.5 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0H727SZR3",
+        "dimensions": {
+          "scent": "Beach Waves",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F6D7SKG7",
+        "dimensions": {
+          "scent": "Fresh & Cozy",
+          "size": "2.5 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CWRFQCWF",
+        "dimensions": {
+          "scent": "Cashmere Gift",
+          "size": "1 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CR3458QW",
+        "dimensions": {
+          "scent": "Pink Champagne",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CYBGMZFK",
+        "dimensions": {
+          "scent": "Cozy Comfort",
+          "size": "2.5 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0H72HV997",
+        "dimensions": {
+          "scent": "Toasted Marshmallow",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F8RCW6PN",
+        "dimensions": {
+          "scent": "Pistachio",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0H3QWFF6W",
+        "dimensions": {
+          "scent": "Whipped Shea & Sugar",
+          "size": "2.5 Fl Oz (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CPCYP629",
+        "dimensions": {
+          "scent": "Vanilla Cashmere",
+          "size": "2.5 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B08KT2Y49F",
+        "dimensions": {
+          "scent": "Pomegranate Raspberry",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CYB26VC8",
+        "dimensions": {
+          "scent": "Cozy Comfort",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CRLBW6BB",
+        "dimensions": {
+          "scent": "Peppermint Cashmere",
+          "size": "2.5 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0H72LCY4V",
+        "dimensions": {
+          "scent": "Pumpkin Chai",
+          "size": "16 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 29,
+    "sellerName": "Amazon.com",
+    "sellerId": null,
+    "shipsFrom": null,
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery Tuesday, December 15 on orders shipped by Amazon over $25",
+    "offerSnapshot": {
+      "status": "success",
+      "completeness": "counts_consistent",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:32.914Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 11,
+      "returnedCount": 11,
+      "emittedCount": 10,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": null,
+          "sellerName": "Amazon",
+          "sellerRating": null,
+          "sellerRatingsTotal": null,
+          "sellerPositivePercent": null,
+          "price": 9.97,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 9.97,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": true,
+          "featuredOffer": true,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B08KT2Z93D"
+        },
+        {
+          "position": 2,
+          "sellerId": "A1VU5KEWAA4WTT",
+          "sellerName": "Wisermerchant",
+          "sellerRating": 4,
+          "sellerRatingsTotal": 6020,
+          "sellerPositivePercent": 73,
+          "price": 15.69,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 15.69,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "December 15 - 17",
+          "offerAsin": "B08KT2Z93D"
+        },
+        {
+          "position": 3,
+          "sellerId": "A15UY3S29L4ILM",
+          "sellerName": "Mega Fantastic Deals",
+          "sellerRating": 4.5,
+          "sellerRatingsTotal": 59,
+          "sellerPositivePercent": 82,
+          "price": 17,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 17,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Wednesday, December 16",
+          "offerAsin": "B08KT2Z93D"
+        },
+        {
+          "position": 4,
+          "sellerId": "A2SMF88QD1PDMB",
+          "sellerName": "Aexes",
+          "sellerRating": 2.5,
+          "sellerRatingsTotal": 195,
+          "sellerPositivePercent": 26,
+          "price": 20,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 20,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "December 24 - 29",
+          "offerAsin": "B08KT2Z93D"
+        },
+        {
+          "position": 5,
+          "sellerId": "A1AT90P5YN70N6",
+          "sellerName": "great quality products..",
+          "sellerRating": 4,
+          "sellerRatingsTotal": 3767,
+          "sellerPositivePercent": 74,
+          "price": 21.59,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 21.59,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Thursday, December 10",
+          "offerAsin": "B08KT2Z93D"
+        },
+        {
+          "position": 6,
+          "sellerId": "ANBP2QT7GES1P",
+          "sellerName": "Novelist Co",
+          "sellerRating": 4,
+          "sellerRatingsTotal": 276,
+          "sellerPositivePercent": 78,
+          "price": 21.96,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 21.96,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Saturday, December 19",
+          "offerAsin": "B08KT2Z93D"
+        },
+        {
+          "position": 7,
+          "sellerId": "AQDA041T5U8RF",
+          "sellerName": "Skyline Market Solutions",
+          "sellerRating": 3,
+          "sellerRatingsTotal": 701,
+          "sellerPositivePercent": 48,
+          "price": 21.99,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 21.99,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Tuesday, December 22",
+          "offerAsin": "B08KT2Z93D"
+        },
+        {
+          "position": 8,
+          "sellerId": "A2AP2H6IMN73DE",
+          "sellerName": "Be-Zone",
+          "sellerRating": 4,
+          "sellerRatingsTotal": 278,
+          "sellerPositivePercent": 82,
+          "price": 22.9,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 22.9,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Tuesday, December 15",
+          "offerAsin": "B08KT2Z93D"
+        },
+        {
+          "position": 9,
+          "sellerId": "A1XCLWS8PSVCDF",
+          "sellerName": "Bedi Distribution",
+          "sellerRating": 4.5,
+          "sellerRatingsTotal": 224,
+          "sellerPositivePercent": 81,
+          "price": 15.4,
+          "currency": "USD",
+          "shippingPrice": 7.99,
+          "landedPrice": 23.39,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Wednesday, December 23",
+          "offerAsin": "B08KT2Z93D"
+        },
+        {
+          "position": 10,
+          "sellerId": "A2BHMA3GTYX2GC",
+          "sellerName": "ZK-INC",
+          "sellerRating": 2.5,
+          "sellerRatingsTotal": 400,
+          "sellerPositivePercent": 41,
+          "price": 23.4,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 23.4,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Thursday, December 24",
+          "offerAsin": "B08KT2Z93D"
+        }
+      ],
+      "warnings": [
+        "truncated_by_maxOffersPerProduct"
+      ]
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews"
+      ],
+      "missingFields": [],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B09V7Z4TJG:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B09V7Z4TJG:us:default:default",
+    "asin": "B09V7Z4TJG",
+    "requestedAsin": "B09V7Z4TJG",
+    "parentAsin": "B0GCMKDSJB",
+    "url": "https://www.amazon.com/dp/B09V7Z4TJG",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Salt Lake... 84138",
+    "observedAt": "2026-12-07T10:58:30.687Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care",
+    "brand": "medicube",
+    "manufacturer": "APR",
+    "category": "Toners & Astringents",
+    "categoryPath": [
+      "Beauty & Personal Care",
+      "Skin Care",
+      "Face",
+      "Toners & Astringents"
+    ],
+    "currentPrice": null,
+    "listPrice": null,
+    "currency": null,
+    "priceRaw": null,
+    "availability": "unknown",
+    "availabilityRaw": null,
+    "rating": 4.6,
+    "ratingsCount": 38584,
+    "boughtInPastMonth": null,
+    "isAmazonChoice": false,
+    "bestSellerRanks": [
+      {
+        "rank": 2,
+        "category": "Beauty & Personal Care"
+      },
+      {
+        "rank": 1,
+        "category": "Facial Toners & Astringents"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/41QbIzhK+TL._SY300_SX300_QL70_FMwebp_.jpg",
+      "https://m.media-amazon.com/images/I/71Mcspt-6AL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71d0-yxSvhL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71FQw3xtADL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71mfhcjpM5L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/717cIqziH6L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/717dKVSvLVL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71DVik65DTL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81fbJaFl9xL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61T5B6CGd+L._SL1500_.jpg"
+    ],
+    "featureBullets": [
+      "Exfoliates and Refines Pores - Perfect for those concerned about enlarged pores, seeking smoother skin, battling greasy skin from excess sebum",
+      "Power of Nature - Dive deep with White Willow Bark (Natural BHA), Citric Acid (AHA), and soothing botanical extracts. Nature's finest ingredients come together for optimal skin clarity.",
+      "Lavender Calmness - Experience therapeutic relaxation with our pads, merging lavender's soothing essence with deep cleansing benefits.",
+      "Transformative Results - Achieve clearer skin with our potent formula: witness a significant reduction in Sebum/Oil by 47.1% and a dramatic decrease in Pore Waste by 87.3%.",
+      "HOW TO USE - After cleansing, swipe with the embossed side, follow with the silky side, and finish by lightly patting for absorption."
+    ],
+    "specifications": {
+      "Item Form": "Pad",
+      "Skin Type": "Acne-Prone, All, Combination, Normal",
+      "Product Benefits": "Exfoliating, Toning, Pore Refining, Sebum Reducing",
+      "Active Ingredients": "Lactic Acid, Salicylic Acid, lactic_acid, salicylic_acid",
+      "Additional Features": "Dual Textured",
+      "Container Type": "Jar",
+      "Scent Name": "Natural",
+      "Target Use Body Part": "Face",
+      "Skin Exfoliant Type": "Chemical",
+      "Special Ingredients": "Lactic Acid, Salicylic Acid, Lavender Oil, White Willow Bark",
+      "Skin Tone": "All",
+      "Item Volume": "70",
+      "Number of Items": "1",
+      "Item Weight": "300 g",
+      "Unit Count": "70 Count",
+      "Size": "70 Count (Pack of 1)",
+      "Package Size Name": "70 Pads",
+      "Brand Name": "medicube",
+      "Item Highlight": "Dual-Textured Facial Pad with 4.5% AHA Lactic Acid, 0.45% BHA Salicylic Acid - For All, Korean Skin Care, 70 Pads, 1 Pack",
+      "Global Trade Identification Number": "08800256114665",
+      "Model Number": "LE",
+      "Manufacturer": "APR",
+      "Manufacturer Part Number": "LE",
+      "Material Features": "Natural",
+      "Material Type Free": "Paraben Free, Sodium Lauryl Sulfate (SLS) Free",
+      "Recommended Uses For Product": "Acne,Toning,Exfoliating"
+    },
+    "variants": [
+      {
+        "asin": "B0BPLYHDPG",
+        "dimensions": {
+          "color": "Deep Vita C",
+          "size": "70 Count (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HDRJ19J6",
+        "dimensions": {
+          "color": "PDRN Jelly Gel",
+          "size": "70 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HPH5PLG2",
+        "dimensions": {
+          "color": "Zero Pore",
+          "size": "70 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HPH36T7K",
+        "dimensions": {
+          "color": "Zero Pore",
+          "size": "70 Count (Pack of 3)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0FJ21Z6BW",
+        "dimensions": {
+          "color": "Kojic Acid Turmeric",
+          "size": "70 Count (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CW1KV8B6",
+        "dimensions": {
+          "color": "Mild",
+          "size": "70 Count (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CV7RX6ML",
+        "dimensions": {
+          "color": "Red Succinic Acid",
+          "size": "70 Count (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HF1RQ186",
+        "dimensions": {
+          "color": "Kojic Acid Turmeric",
+          "size": "70 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0GVDD3ZXZ",
+        "dimensions": {
+          "color": "PDRN Cooling",
+          "size": "90 Count (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B09V7Z4TJG",
+        "dimensions": {
+          "color": "Zero Pore",
+          "size": "70 Count (Pack of 1)"
+        },
+        "isSelected": true
+      },
+      {
+        "asin": "B0DX74CWSQ",
+        "dimensions": {
+          "color": "PDRN Jelly Gel",
+          "size": "70 Count (Pack of 1)"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 11,
+    "sellerName": null,
+    "sellerId": null,
+    "shipsFrom": null,
+    "fulfilledByAmazon": null,
+    "deliveryInfo": null,
+    "offerSnapshot": {
+      "status": "partial",
+      "completeness": "partial",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:33.156Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 2,
+      "returnedCount": 1,
+      "emittedCount": 1,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": "AA2OB0KKS38CJ",
+          "sellerName": "Medicube & Aprilskin",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 15200,
+          "sellerPositivePercent": 100,
+          "price": 18.9,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 18.9,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": true,
+          "featuredOffer": true,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B09V7Z4TJG"
+        }
+      ],
+      "warnings": [
+        "fewer_offers_returned_than_reported"
+      ]
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "no_featured_offer_in_source",
+        "ratingsCount_is_source_total_reviews",
+        "offer_snapshot_not_current_previous_state_kept"
+      ],
+      "missingFields": [
+        "currentPrice",
+        "currency",
+        "sellerName",
+        "availability"
+      ],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B0B2RM68G2:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B0B2RM68G2:us:default:default",
+    "asin": "B0B2RM68G2",
+    "requestedAsin": "B0B2RM68G2",
+    "parentAsin": "B0FPMN9D69",
+    "url": "https://www.amazon.com/dp/B0B2RM68G2",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Mesa 85201",
+    "observedAt": "2026-12-07T10:58:31.194Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea)",
+    "brand": "BIODANCE",
+    "manufacturer": "Biodance",
+    "category": "Masks",
+    "categoryPath": [
+      "Beauty & Personal Care",
+      "Skin Care",
+      "Face",
+      "Treatments & Masks",
+      "Masks"
+    ],
+    "currentPrice": 19,
+    "listPrice": null,
+    "currency": "USD",
+    "priceRaw": "$19.00",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.5,
+    "ratingsCount": 54004,
+    "boughtInPastMonth": "100K+ bought in past month",
+    "isAmazonChoice": true,
+    "bestSellerRanks": [
+      {
+        "rank": 3,
+        "category": "Beauty & Personal Care"
+      },
+      {
+        "rank": 1,
+        "category": "Facial Masks"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/41tWrXK7Z8L._SY300_SX300_QL70_ML2_.jpg",
+      "https://m.media-amazon.com/images/I/51ubxqzNGIL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/61YEopUmlqL._SL1280_.jpg",
+      "https://m.media-amazon.com/images/I/610IgxQeWyL._SL1280_.jpg",
+      "https://m.media-amazon.com/images/I/6166ORRIHbL._SL1280_.jpg",
+      "https://m.media-amazon.com/images/I/712oAAov1ML._SL1280_.jpg",
+      "https://m.media-amazon.com/images/I/71BzYNReciL._SL1280_.jpg",
+      "https://m.media-amazon.com/images/I/61KZjEozd3L._SL1280_.jpg"
+    ],
+    "featureBullets": [
+      "PORE TIGHTENING & FIRMING: Formulated with ultra-low molecular collagen to help refine the appearance of enlarged pores, maintain skin elasticity, and smooth the appearance of fine lines and wrinkles",
+      "DEEP HYDRATION: Oligo-hyaluronic acid in the Biodance Bio-Collagen Real Deep Mask provides superior moisturizing effects compared to regular hyaluronic acid. It quickly hydrates the skin's surface and penetrates deeper layers, leaving the complexion feeling soft, smooth, and well-moisturized",
+      "BRIGHTENS THE SKIN: Formulated with Galactomyces Ferment Filtrate and Niacinamide to help maintain an even-looking skin tone and texture while providing antioxidant benefits for healthier-looking, more radiant skin",
+      "UNIQUE OVERNIGHT ABSORPTION: Each 1.19 oz bottle of essence is solidified into each mask sheet. Unlike regular sheet masks, our signature hydrogel mask becomes transparent as active ingredients melt deep into the skin. Recommended for overnight use or a minimum of 3-4 hours for a flawless glass-skin glow",
+      "SAFE FOR SENSITIVE SKIN: Formulated without 19 specified ingredients of concern to provide gentle care for sensitive skin. We ensure safe, hypoallergenic care that delivers deep, long-lasting improvements beyond temporary effects.",
+      "CONVENIENT TRAVEL SIZE: Includes four individually packaged 1.19 oz hydrogel masks, making them easy to pack for travel or enjoy as self-care essentials at home as part of your Korean skincare routine"
+    ],
+    "specifications": {
+      "Item Form": "Sheet",
+      "Product Benefits": "Anti Aging, Firming, Hydrating, Moisturizing, Pore Treatment",
+      "Scent Name": "Collagen",
+      "Skin Type": "All",
+      "Other Special Features of the Product": "Clinically Tested",
+      "Active Ingredients": "Collagen, hyaluronic_acid",
+      "Target Use Body Part": "Face",
+      "Skin Tone": "All",
+      "Brand Name": "BIODANCE",
+      "Item Highlight": "Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Korean Skin Care",
+      "Item Weight": "4.79 ounces",
+      "Manufacturer": "Biodance",
+      "Model Number": "Bio124",
+      "Manufacturer Part Number": "Bio124",
+      "Unit Count": "4 Count",
+      "Number of Items": "1",
+      "Item Volume": "1.19 fluid ounces",
+      "Size": "4 Count (Pack of 1)",
+      "Material Type Free": "Non-toxic",
+      "Material Features": "Hydrogel mask",
+      "Recommended Uses For Product": "Hydrating"
+    },
+    "variants": [
+      {
+        "asin": "B0HBYZ1XSQ",
+        "dimensions": {
+          "scent": "Cera-nol",
+          "size": "4 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0GY427BJK",
+        "dimensions": {
+          "scent": "PDRN",
+          "size": "4 Count (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DR7P1TKL",
+        "dimensions": {
+          "scent": "Sea Kelp",
+          "size": "4 Count (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HPRM5RWD",
+        "dimensions": {
+          "scent": "Sea Kelp",
+          "size": "4 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HBYJN2ZL",
+        "dimensions": {
+          "scent": "Collagen",
+          "size": "4 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HPSKW7R3",
+        "dimensions": {
+          "scent": "PDRN",
+          "size": "4 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0B2RM68G2",
+        "dimensions": {
+          "scent": "Collagen",
+          "size": "4 Count (Pack of 1)"
+        },
+        "isSelected": true
+      },
+      {
+        "asin": "B0CWGSP1WY",
+        "dimensions": {
+          "scent": "Cera-nol",
+          "size": "4 Count (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0H89TWF3G",
+        "dimensions": {
+          "scent": "Sea Kelp",
+          "size": "4 Count (Pack of 4)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0B879FZBZ",
+        "dimensions": {
+          "scent": "Collagen",
+          "size": "16 Count (Pack of 1)"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 10,
+    "sellerName": "Biodance",
+    "sellerId": "A32G6WMG4M7YFK",
+    "shipsFrom": "Amazon",
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery Saturday, December 12 on orders shipped by Amazon over $25",
+    "offerSnapshot": {
+      "status": "success",
+      "completeness": "counts_consistent",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:37.051Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 4,
+      "returnedCount": 4,
+      "emittedCount": 4,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": "A32G6WMG4M7YFK",
+          "sellerName": "Biodance",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 3962,
+          "sellerPositivePercent": 100,
+          "price": 19,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 19,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": true,
+          "featuredOffer": true,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0B2RM68G2"
+        },
+        {
+          "position": 2,
+          "sellerId": "A32G6WMG4M7YFK",
+          "sellerName": "Biodance",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 3962,
+          "sellerPositivePercent": 100,
+          "price": 19,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 19,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "December 21 - 28",
+          "offerAsin": "B0B2RM68G2"
+        },
+        {
+          "position": 3,
+          "sellerId": null,
+          "sellerName": "Amazon",
+          "sellerRating": null,
+          "sellerRatingsTotal": null,
+          "sellerPositivePercent": null,
+          "price": 19,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 19,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0B2RM68G2"
+        },
+        {
+          "position": 4,
+          "sellerId": "A32G6WMG4M7YFK",
+          "sellerName": "Biodance",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 3962,
+          "sellerPositivePercent": 100,
+          "price": 19,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 19,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": true,
+          "featuredOffer": false,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0B2RM68G2"
+        }
+      ],
+      "warnings": []
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews"
+      ],
+      "missingFields": [],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B08H3JPH74:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B08H3JPH74:us:default:default",
+    "asin": "B08H3JPH74",
+    "requestedAsin": "B08H3JPH74",
+    "parentAsin": "B0BPTW75RG",
+    "url": "https://www.amazon.com/dp/B08H3JPH74",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Sanjose 95101",
+    "observedAt": "2026-12-07T10:58:36.357Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black",
+    "brand": null,
+    "manufacturer": "Maybelline New York",
+    "category": "Mascara",
+    "categoryPath": [
+      "Beauty & Personal Care",
+      "Makeup",
+      "Eyes",
+      "Mascara"
+    ],
+    "currentPrice": 10.82,
+    "listPrice": 13.99,
+    "currency": "USD",
+    "priceRaw": "$10.82 with 23 percent savings",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.5,
+    "ratingsCount": 193522,
+    "boughtInPastMonth": "100K+ bought in past month",
+    "isAmazonChoice": false,
+    "bestSellerRanks": [
+      {
+        "rank": 9,
+        "category": "Beauty & Personal Care"
+      },
+      {
+        "rank": 1,
+        "category": "Mascara"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/41Yk+glcFWL._SY300_SX300_QL70_FMwebp_.jpg",
+      "https://m.media-amazon.com/images/I/71Q+MCFRkTL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71+hnKjC09L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/91Fcaj-Y8nL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81VZt+EJKnL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/91VrO8kk1jL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81uoE2Fv3eL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/910dhErW-WL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/91uw14XopAL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/916qEbI42-L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71m3H3T9VgL._SL1500_.jpg"
+    ],
+    "featureBullets": [
+      "Lengthening Mascara: This volumizing washable mascara formula is infused with bamboo extract and fibers for long, full and lightweight lashes that don't flake or smudge",
+      "Lash Extension Brush: Features our exclusive Flex Tower mascara brush that bends to volumize and extend every single lash from root to tip; Ophthalmologist and allergy tested, suitable for sensitive eyes and contact lens wearers",
+      "It's All in the Eyes: Subtle lines, smokey vibes, custom brow looks, classic tones or a shot of color; Our eyeshadow, eyeliner, brows and mascara collections are designed to transform your look",
+      "Create any look with Maybelline; foundation, BB creams, concealers, and setting powders for the perfect canvas, eye shadows, mascara, brow pencils, and eyeliners for any eye look and lip products, from showstopping lipstick to plumping lip gloss"
+    ],
+    "specifications": {
+      "Product Benefits": "Defining, Lengthening, Volumizing, Washable",
+      "Brand Name": "MAYBELLINE",
+      "Item Form": "Liquid",
+      "Number of Items": "1",
+      "Container Type": "Tube",
+      "Package Type Name": "Tube",
+      "UPC": "041554590517",
+      "Manufacturer": "Maybelline New York",
+      "Item Highlight": "Lengthening, Defining, Curling, Multiplying, Buildable Mascara Formula, Up to 24HR Wear",
+      "Global Trade Identification Number": "00041554590517",
+      "Item Weight": "1.13 g",
+      "Model Number": "041554590517",
+      "Skin Type": "Sensitive",
+      "Manufacturer Part Number": "041554590517",
+      "Skin Tone": "All",
+      "Other Special Features of the Product": "High Pigment Density",
+      "Specialty": "natural",
+      "Water Resistance Level": "Not Water Resistant",
+      "Mascara Wand Type": "Straight",
+      "Coverage": "Full",
+      "Item Volume": "0.24 fluid ounces",
+      "Item Dimensions": "0.85 x 2.75 x 5.63 inches",
+      "Color": "BLACKEST BLACK",
+      "Material Type Free": "Paraben Free"
+    },
+    "variants": [
+      {
+        "asin": "B0BCQZ29B8",
+        "dimensions": {
+          "color": "TINTED PRIMER SOFT BLACK",
+          "size": "0.26 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B09J5HRNTM",
+        "dimensions": {
+          "color": "COSMIC BLACK",
+          "size": "0.24 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B08H46YXYH",
+        "dimensions": {
+          "color": "VERY BLACK",
+          "size": "0.24 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HGGSVBVJ",
+        "dimensions": {
+          "color": "Silver Chrome (Limited Edition)",
+          "size": "0.25 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B08H3JPH74",
+        "dimensions": {
+          "color": "BLACKEST BLACK",
+          "size": "0.24 Fl Oz (Pack of 1)"
+        },
+        "isSelected": true
+      },
+      {
+        "asin": "B0GSHCXF32",
+        "dimensions": {
+          "color": "Navy Records",
+          "size": "0.24 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CLBP6S9V",
+        "dimensions": {
+          "color": "BLUE MIST",
+          "size": "0.24 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F5BWVK9R",
+        "dimensions": {
+          "color": "PLUM TWILIGHT",
+          "size": "0.24 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F5BWWD46",
+        "dimensions": {
+          "color": "GREEN ALTITUDE",
+          "size": "0.24 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B08H4FSGDW",
+        "dimensions": {
+          "color": "WASHABLE VERY BLACK",
+          "size": "0.24 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B08H43738R",
+        "dimensions": {
+          "color": "BROWNISH BLACK",
+          "size": "0.24 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DFR5RL2D",
+        "dimensions": {
+          "color": "SPACE DIAMOND",
+          "size": "0.24 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1PH5J8S",
+        "dimensions": {
+          "color": "BURGUNDY HAZE",
+          "size": "0.24 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B09VCXH9GF",
+        "dimensions": {
+          "color": "TRUE BROWN",
+          "size": "0.24 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 14,
+    "sellerName": "Amazon.com",
+    "sellerId": null,
+    "shipsFrom": null,
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery Saturday, December 12 on orders shipped by Amazon over $25",
+    "offerSnapshot": {
+      "status": "partial",
+      "completeness": "partial",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:37.963Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 15,
+      "returnedCount": 11,
+      "emittedCount": 10,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": null,
+          "sellerName": "Amazon",
+          "sellerRating": null,
+          "sellerRatingsTotal": null,
+          "sellerPositivePercent": null,
+          "price": 10.82,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 10.82,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": true,
+          "featuredOffer": true,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B08H3JPH74"
+        },
+        {
+          "position": 2,
+          "sellerId": "A3R0PQ5YHTGG9Y",
+          "sellerName": "Bow Buy inc",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 210,
+          "sellerPositivePercent": 98,
+          "price": 9.99,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 9.99,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "December 23 - January 3",
+          "offerAsin": "B08H3JPH74"
+        },
+        {
+          "position": 3,
+          "sellerId": "A30DO2DHG2KYAN",
+          "sellerName": "Budge's Store",
+          "sellerRating": 4.5,
+          "sellerRatingsTotal": 7935,
+          "sellerPositivePercent": 93,
+          "price": 12.77,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 12.77,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Thursday, December 17",
+          "offerAsin": "B08H3JPH74"
+        },
+        {
+          "position": 4,
+          "sellerId": "A2SXOQ6PD52WFW",
+          "sellerName": "Premier Retail Solutions",
+          "sellerRating": 4.5,
+          "sellerRatingsTotal": 442,
+          "sellerPositivePercent": 88,
+          "price": 12.95,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 12.95,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Tuesday, December 15",
+          "offerAsin": "B08H3JPH74"
+        },
+        {
+          "position": 5,
+          "sellerId": "A2VEBW6CLDKLGJ",
+          "sellerName": "Mak Treasures",
+          "sellerRating": 3.5,
+          "sellerRatingsTotal": 373,
+          "sellerPositivePercent": 58,
+          "price": 14.79,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 14.79,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Friday, December 18",
+          "offerAsin": "B08H3JPH74"
+        },
+        {
+          "position": 6,
+          "sellerId": "A54C94AWVCS0T",
+          "sellerName": "BEAUTY PLUS",
+          "sellerRating": 4.5,
+          "sellerRatingsTotal": 5750,
+          "sellerPositivePercent": 84,
+          "price": 14.85,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 14.85,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Tuesday, December 15",
+          "offerAsin": "B08H3JPH74"
+        },
+        {
+          "position": 7,
+          "sellerId": "A2EMKHW7C6RQRZ",
+          "sellerName": "Beauty N Magic",
+          "sellerRating": 4,
+          "sellerRatingsTotal": 48197,
+          "sellerPositivePercent": 79,
+          "price": 16.17,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 16.17,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "December 17 - 21",
+          "offerAsin": "B08H3JPH74"
+        },
+        {
+          "position": 8,
+          "sellerId": "A47UE61OAGKO4",
+          "sellerName": "Vitabox",
+          "sellerRating": 4.5,
+          "sellerRatingsTotal": 19436,
+          "sellerPositivePercent": 91,
+          "price": 16.86,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 16.86,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Tuesday, December 15",
+          "offerAsin": "B08H3JPH74"
+        },
+        {
+          "position": 9,
+          "sellerId": "A1VU5KEWAA4WTT",
+          "sellerName": "Wisermerchant",
+          "sellerRating": 4,
+          "sellerRatingsTotal": 6020,
+          "sellerPositivePercent": 73,
+          "price": 17.1,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 17.1,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "December 17 - 21",
+          "offerAsin": "B08H3JPH74"
+        },
+        {
+          "position": 10,
+          "sellerId": "A3KF7D0PBQP3GD",
+          "sellerName": "overstockdrugstore",
+          "sellerRating": 4.5,
+          "sellerRatingsTotal": 18991,
+          "sellerPositivePercent": 88,
+          "price": 19.46,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 19.46,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Monday, December 21",
+          "offerAsin": "B08H3JPH74"
+        }
+      ],
+      "warnings": [
+        "fewer_offers_returned_than_reported",
+        "truncated_by_maxOffersPerProduct"
+      ]
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews",
+        "offer_snapshot_not_current_previous_state_kept"
+      ],
+      "missingFields": [
+        "brand"
+      ],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B0DGTMR754:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B0DGTMR754:us:default:default",
+    "asin": "B0DGTMR754",
+    "requestedAsin": "B0DGTMR754",
+    "parentAsin": "B0GK19HWFZ",
+    "url": "https://www.amazon.com/dp/B0DGTMR754",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Phoenix 85001",
+    "observedAt": "2026-12-07T10:58:36.148Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate",
+    "brand": "medicube",
+    "manufacturer": "Medicube",
+    "category": "Masks",
+    "categoryPath": [
+      "Beauty & Personal Care",
+      "Skin Care",
+      "Face",
+      "Treatments & Masks",
+      "Masks"
+    ],
+    "currentPrice": 19,
+    "listPrice": 20.9,
+    "currency": "USD",
+    "priceRaw": "$19.00 with 9 percent savings",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.6,
+    "ratingsCount": 15783,
+    "boughtInPastMonth": "100K+ bought in past month",
+    "isAmazonChoice": false,
+    "bestSellerRanks": [
+      {
+        "rank": 5,
+        "category": "Beauty & Personal Care"
+      },
+      {
+        "rank": 2,
+        "category": "Facial Masks"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/31yDlsAXbrL._SY300_SX300_QL70_FMwebp_.jpg",
+      "https://m.media-amazon.com/images/I/61An0jiJFvL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71WL3TEFkGL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71qg2OAMwRL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71Us07IezqL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71B2GhwJPrL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71UPFTbQTML._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/710y4LgUjCL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71uWfsljM8L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71QFsQ-UXkL._SL1500_.jpg"
+    ],
+    "featureBullets": [
+      "Advanced Formulation: Enriched with Salmon DNA PDRN and low-molecular collagen for a plump, glowing complexion. PDRN boosts hydration and supports collagen production. Hydrolyzed Collagen penetrates deeply to make your skin look smooth.",
+      "Color-Changing Gel : Jelly mask transforms from opaque to transparent, indicating optimal absorption.",
+      "Enhanced Elasticity & Hydration : 9.3% improvement in fine lines around the eyes. + 2.9% improvement in overall skin elasticity. + 8.2% improvement in skin texture after just one use. + 79.9% improvement in surface hydration immediately after use. + 39.4% improvement in moisture retention for 24 hours. (*Individual results may vary)",
+      "Low Irritating skin barrier care : Dermatologically tested and free from artificial colors. One mask offers 24-hour moisture barrier protection.",
+      "Use Every Piece : Don’t waste the eye and mouth parts of the mask—place them on dry areas for extra hydration and care."
+    ],
+    "specifications": {
+      "Item Form": "Mask",
+      "Product Benefits": "Firming",
+      "Scent Name": "Fragrance(Parfum)",
+      "Skin Type": "All",
+      "Other Special Features of the Product": "Elasticity",
+      "Active Ingredients": "Salmon PDRN, Collagen",
+      "Target Use Body Part": "Face",
+      "Skin Tone": "Uneven skin tone",
+      "Brand Name": "medicube",
+      "Item Highlight": "Overnight Face Mask for Glass Glow Skin - Hydration, Firming, Moisturizing & Elasticity Care, Korean Skincare, 28g x 4ea",
+      "Item Weight": "34 g",
+      "Manufacturer": "Medicube",
+      "Model Number": "8800256114399",
+      "Manufacturer Part Number": "PDRNMASK",
+      "Unit Count": "4 Count",
+      "Number of Items": "1",
+      "Item Volume": "28 ml",
+      "Size": "4 Count (Pack of 1)",
+      "Material Type Free": "Artificial Color Free",
+      "Recommended Uses For Product": "Enhance Skin Elasticity"
+    },
+    "variants": [
+      {
+        "asin": "B0GYX9GFWH",
+        "dimensions": {
+          "pattern": "NAD EGF"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DPJRS9DS",
+        "dimensions": {
+          "pattern": "Kojic Acid"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DGTMR754",
+        "dimensions": {
+          "pattern": "PDRN"
+        },
+        "isSelected": true
+      }
+    ],
+    "variantCount": 3,
+    "sellerName": "Medicube & Aprilskin",
+    "sellerId": "AA2OB0KKS38CJ",
+    "shipsFrom": "Amazon",
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery Tuesday, December 15 on orders shipped by Amazon over $25",
+    "offerSnapshot": {
+      "status": "success",
+      "completeness": "counts_consistent",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:38.266Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 1,
+      "returnedCount": 1,
+      "emittedCount": 1,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": "AA2OB0KKS38CJ",
+          "sellerName": "Medicube & Aprilskin",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 15200,
+          "sellerPositivePercent": 100,
+          "price": 19,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 19,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": true,
+          "featuredOffer": true,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0DGTMR754"
+        }
+      ],
+      "warnings": []
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews"
+      ],
+      "missingFields": [],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B0DGPSZVW3:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B0DGPSZVW3:us:default:default",
+    "asin": "B0DGPSZVW3",
+    "requestedAsin": "B0DGPSZVW3",
+    "parentAsin": "B0G56435HQ",
+    "url": "https://www.amazon.com/dp/B0DGPSZVW3",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Phoenix 85001",
+    "observedAt": "2026-12-07T10:58:40.843Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 1.69fl.oz",
+    "brand": "medicube",
+    "manufacturer": "Medicube",
+    "category": "Face Moisturizers",
+    "categoryPath": [
+      "Beauty & Personal Care",
+      "Skin Care",
+      "Face",
+      "Creams & Moisturizers",
+      "Face Moisturizers"
+    ],
+    "currentPrice": 14.9,
+    "listPrice": null,
+    "currency": "USD",
+    "priceRaw": "$14.90",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.5,
+    "ratingsCount": 45555,
+    "boughtInPastMonth": "100K+ bought in past month",
+    "isAmazonChoice": true,
+    "bestSellerRanks": [
+      {
+        "rank": 19,
+        "category": "Beauty & Personal Care"
+      },
+      {
+        "rank": 2,
+        "category": "Face Moisturizers"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/31wI2d5fOoL._SY300_SX300_QL70_FMwebp_.jpg",
+      "https://m.media-amazon.com/images/I/61aDluwKSxL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71okG1bt4oL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81IylfQ-jVL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71sN6-oFpHL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71y-EEQrTtL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71v433zZRJL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/712pthvoK8L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71167SW5+IL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61J92TC0XLL._SL1500_.jpg"
+    ],
+    "featureBullets": [
+      "EVEN OUT UNEVEN SKIN TONE – Unlock the power of a transparent collagen jelly cream designed to specifically target and correct uneven skin tone. Reveal a more harmonious, luminous complexion for a naturally smooth and radiant look",
+      "GLASS GLOW SKIN - Discover a transparent collagen jelly cream offering anti-aging benefits. Enhance facial contours, promote firmness, and achieve a polished, glowing complexion effortlessly.",
+      "PRODUCT BENEFITS - Instantly experience tightened, radiant skin with the 'Korean Glass Glow' effect post-application. Dermatologist-tested, low-irritating, silicone-free, with a skin-friendly pH of 5.69–7.69 and no artificial colorants.",
+      "KEY INGREDIENTS - Hydrolyzed Collagen: Smaller segments enable better skin absorption, preserving firmness and elasticity, and Niacinamide (Vitamin B3) enhances the skin's barrier function and boosts hydration for improved texture. arrier function and boosts hydration for improved texture.",
+      "DERMATOLOGIST TESTED - Skin elasticity 1.793% improved and Sagging skin 2.488% improved after 24hr.",
+      "HOW TO APPLY - Apply a quarter amount of jelly cream morning and evening to face and décolletage (neck & chest), after applying targeted serums that address your individual skin concerns."
+    ],
+    "specifications": {
+      "Brand Name": "medicube",
+      "Age Range Description": "Adult",
+      "Skin Type": "All",
+      "Number of Items": "1",
+      "Item Form": "Cream",
+      "Target Use Body Part": "Face",
+      "Product Benefits": "Hydrating, Anti Aging, Elasticity",
+      "Specific Uses For Product": "Firming",
+      "Country as Labeled": "Republic of Korea",
+      "Model Name": "8800256112227",
+      "Recommended Uses For Product": "Wrinkles",
+      "Item Highlight": "medicube Collagen Jelly Cream for Skin Barrier, Hydration & Plumping, 1.69 fl.oz",
+      "Manufacturer": "Medicube",
+      "Model Number": "8800256112227",
+      "Manufacturer Part Number": "8800256112227",
+      "Item Volume": "50 ml",
+      "Item Dimensions": "2.36 x 2.36 x 2.36 inches",
+      "Unit Count": "1.69 Fluid Ounces",
+      "Item Weight": "50 g",
+      "Active Ingredients": "Niacinamide, Hydrolyzed Collagen",
+      "Other Special Features of the Product": "Jelly Cream",
+      "Scent Name": "Unscented"
+    },
+    "variants": [
+      {
+        "asin": "B0DGPSZVW3",
+        "dimensions": {
+          "color": "Jelly Cream",
+          "size": "1.69 Fl Oz (Pack of 1)"
+        },
+        "isSelected": true
+      },
+      {
+        "asin": "B0FPQ3Z16S",
+        "dimensions": {
+          "color": "Hyaluronic Acid",
+          "size": "1.69 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HPH3L8MM",
+        "dimensions": {
+          "color": "Hyaluronic Acid",
+          "size": "1.69 Fl Oz (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0H91T49CV",
+        "dimensions": {
+          "color": "Collagen",
+          "size": "1.69 Fl Oz (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0H73W9JLJ",
+        "dimensions": {
+          "color": "Collagen",
+          "size": "3.71 Fl Oz (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CM2PPNMW",
+        "dimensions": {
+          "color": "Collagen",
+          "size": "3.71 Fl Oz (Pack of 1)"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 6,
+    "sellerName": "Medicube & Aprilskin",
+    "sellerId": "AA2OB0KKS38CJ",
+    "shipsFrom": "Amazon",
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery December 12 - 15 on orders shipped by Amazon over $25",
+    "offerSnapshot": {
+      "status": "success",
+      "completeness": "counts_consistent",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:41.336Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 1,
+      "returnedCount": 1,
+      "emittedCount": 1,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": "AA2OB0KKS38CJ",
+          "sellerName": "Medicube & Aprilskin",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 15200,
+          "sellerPositivePercent": 100,
+          "price": 14.9,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 14.9,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": false,
+          "featuredOffer": true,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0DGPSZVW3"
+        }
+      ],
+      "warnings": []
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews"
+      ],
+      "missingFields": [],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B074PVTPBW:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B074PVTPBW:us:default:default",
+    "asin": "B074PVTPBW",
+    "requestedAsin": "B074PVTPBW",
+    "parentAsin": "B0HN5V84F1",
+    "url": "https://www.amazon.com/dp/B074PVTPBW",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Newark 07101",
+    "observedAt": "2026-12-07T10:58:40.838Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct",
+    "brand": "Mighty Patch",
+    "manufacturer": "Mighty Patch",
+    "category": "Pore Cleansing Strips",
+    "categoryPath": [
+      "Beauty & Personal Care",
+      "Skin Care",
+      "Face",
+      "Treatments & Masks",
+      "Pore Cleansing Strips"
+    ],
+    "currentPrice": 11.97,
+    "listPrice": 12.99,
+    "currency": "USD",
+    "priceRaw": "$11.97 with 8 percent savings",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.6,
+    "ratingsCount": 187784,
+    "boughtInPastMonth": "100K+ bought in past month",
+    "isAmazonChoice": true,
+    "bestSellerRanks": [
+      {
+        "rank": 4,
+        "category": "Beauty & Personal Care"
+      },
+      {
+        "rank": 1,
+        "category": "Pore Cleansing Strips"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/41OdOinu2uL._SY300_SX300_QL70_FMwebp_.jpg",
+      "https://m.media-amazon.com/images/I/619GVXIlhjL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81nUFHl9PLL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81sTfpLWQoL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81VvEf9NbhL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71aSpThTOnL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71Dqu5vbLFL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/716eswOKoFL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81Dl1uJvlQL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61fcbHVlc8L._SL1500_.jpg"
+    ],
+    "featureBullets": [
+      "THE ORIGINAL AWARD-WINNING ACNE PATCH. Mighty Patch is a hydrocolloid sticker that visibly flattens pimples overnight. No popping necessary. Just stick it on, get some beauty sleep, and wake up with clearer skin.",
+      "SHRINKS ZITS IN 6 HOURS. With 50% more gunk-absorbing power than other brands, our pure medical-grade hydrocolloid effortlessly pulls the pus out of whiteheads and speeds up healing.",
+      "ALL-NIGHT ADHESION. Strong enough to stay on through a whole night of tossing, turning, and pillow-squishing. Easy to remove in the AM with zero redness or irritation.",
+      "BLENDS SEAMLESSLY INTO SKIN. Ultra-thin sticker with a translucent matte finish that keeps your pimple under wraps day or night. So comfortable, you’ll forget it’s even there.",
+      "PEACE-OF-MIND DESIGN. Our hydrocolloid acne patches are UV sterilized, non-toxic, and totally skin-safe. Each box comes with 36 or 72 medium dots (12 millimeters) on easy-peel perforated sheets."
+    ],
+    "specifications": {
+      "Item Form": "Patch",
+      "Scent Name": "Unscented",
+      "Product Benefits": "Blemishes Treatment",
+      "Skin Type": "Combination, Dry, Normal, Oily, Sensitive",
+      "Target Use Body Part": "Face",
+      "Active Ingredients": "Hydrocolloid",
+      "Container Type": "Carton",
+      "Brand Name": "Mighty Patch",
+      "Set Name": "Original",
+      "Item Highlight": "#1 Hydrocolloid Acne Patches, Shrinking Zits & Whiteheads in 1 Use, Spot Treatment, Pimple Stickers for Face",
+      "Unit Count": "36 Count",
+      "Global Trade Identification Number": "00864475000404, 00864475000497",
+      "UPC": "864475000404",
+      "Number of Items": "1",
+      "Included Components": "Extractor Tool",
+      "Manufacturer": "Mighty Patch",
+      "Model Number": "MP001CA",
+      "Manufacturer Part Number": "MP001CA",
+      "Item Volume": "12 ml",
+      "Size": "36 Count (Pack of 1)",
+      "Material Features": "Vegan"
+    },
+    "variants": [
+      {
+        "asin": "B0H73JKWLX",
+        "dimensions": {
+          "size": "30 Count (Pack of 4)",
+          "set": "Invisible+"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B07B4KQVK6",
+        "dimensions": {
+          "size": "72 Count (Pack of 1)",
+          "set": "Original"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DVJ7BLQ7",
+        "dimensions": {
+          "size": "72 Count (Pack of 1)",
+          "set": "Invisible+"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0GGMB1BWX",
+        "dimensions": {
+          "size": "72 Count (Pack of 2)",
+          "set": "Invisible+"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HHFG4Q64",
+        "dimensions": {
+          "size": "1 Count (Pack of 24)",
+          "set": "Frost Pop"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0GGLXRVH4",
+        "dimensions": {
+          "size": "75 Count (Pack of 2)",
+          "set": "Original"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D38DMBPQ",
+        "dimensions": {
+          "size": "30 Count (Pack of 1)",
+          "set": "Invisible+"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B074PVTPBW",
+        "dimensions": {
+          "size": "36 Count (Pack of 1)",
+          "set": "Original"
+        },
+        "isSelected": true
+      },
+      {
+        "asin": "B0H73QXRVL",
+        "dimensions": {
+          "size": "36 Count (Pack of 2)",
+          "set": "Original"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DNR8RF83",
+        "dimensions": {
+          "size": "75 Count (Pack of 1)",
+          "set": "Original"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 10,
+    "sellerName": "Hero Cosmetics",
+    "sellerId": "A3A6NFZ609WPO5",
+    "shipsFrom": "Amazon",
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery Saturday, December 12 on orders shipped by Amazon over $25",
+    "offerSnapshot": {
+      "status": "success",
+      "completeness": "counts_consistent",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:41.989Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 3,
+      "returnedCount": 3,
+      "emittedCount": 3,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": "A3A6NFZ609WPO5",
+          "sellerName": "Hero Cosmetics",
+          "sellerRating": 4.5,
+          "sellerRatingsTotal": 15311,
+          "sellerPositivePercent": 82,
+          "price": 11.97,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 11.97,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": true,
+          "featuredOffer": true,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B074PVTPBW"
+        },
+        {
+          "position": 2,
+          "sellerId": null,
+          "sellerName": "Amazon",
+          "sellerRating": null,
+          "sellerRatingsTotal": null,
+          "sellerPositivePercent": null,
+          "price": 12.99,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 12.99,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": true,
+          "featuredOffer": false,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B074PVTPBW"
+        },
+        {
+          "position": 3,
+          "sellerId": null,
+          "sellerName": "Amazon",
+          "sellerRating": null,
+          "sellerRatingsTotal": null,
+          "sellerPositivePercent": null,
+          "price": 18.29,
+          "currency": "USD",
+          "shippingPrice": 9.95,
+          "landedPrice": 28.24,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": null,
+          "offerAsin": "B074PVTPBW"
+        }
+      ],
+      "warnings": []
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews"
+      ],
+      "missingFields": [],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B07PBXXNCY:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B07PBXXNCY:us:default:default",
+    "asin": "B07PBXXNCY",
+    "requestedAsin": "B07PBXXNCY",
+    "parentAsin": "B0HJBHTSSC",
+    "url": "https://www.amazon.com/dp/B07PBXXNCY",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Salt Lake... 84138",
+    "observedAt": "2026-12-07T10:58:41.668Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted, Makeup Remover Dry Wipes, Ultra Soft, 1 Pack, 50 Ct",
+    "brand": "CLEAN SKIN CLUB",
+    "manufacturer": "Clean Skin Club",
+    "category": "Cloths & Towelettes",
+    "categoryPath": [
+      "Beauty & Personal Care",
+      "Skin Care",
+      "Face",
+      "Cleansers",
+      "Cloths & Towelettes"
+    ],
+    "currentPrice": 17.95,
+    "listPrice": null,
+    "currency": "USD",
+    "priceRaw": "$17.95",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.8,
+    "ratingsCount": 41716,
+    "boughtInPastMonth": "100K+ bought in past month",
+    "isAmazonChoice": true,
+    "bestSellerRanks": [
+      {
+        "rank": 8,
+        "category": "Beauty & Personal Care"
+      },
+      {
+        "rank": 1,
+        "category": "Facial Cleansing Cloths & Towelettes"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/41im4p5xlmL._SY300_SX300_QL70_FMwebp_.jpg",
+      "https://m.media-amazon.com/images/I/61Cn1ooILhL._SL1077_.jpg",
+      "https://m.media-amazon.com/images/I/61nCE2K0HjL._SL1080_.jpg",
+      "https://m.media-amazon.com/images/I/81+BqrVEGaL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81IHzN6oiiL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81bnHMoeSDL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/615eAokSonL._SL1080_.jpg",
+      "https://m.media-amazon.com/images/I/71V1a0z9tvL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81DwsLGzRAL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/818xVvD4IYL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81OrFTJDgoL._SL1500_.jpg"
+    ],
+    "featureBullets": [
+      "1 pack of Clean Skin Club ORIGINAL Clean Towels XL for a total of 50 face towels.",
+      "50 Single-use, dry facial towels that are dermatologist tested and approved.",
+      "⁠Clinically shown to help individuals achieve visibly clearer skin, less irritation, and to reduce the appearance of redness.",
+      "Always have a clean, single use towel to dry your face.",
+      "Advanced cellulose fiber technology designed to support overall skin health and skin barrier function.",
+      "Face Towels that are ⁠100% vegan & cruelty free."
+    ],
+    "specifications": {
+      "Brand Name": "CLEAN SKIN CLUB",
+      "Number of Items": "1",
+      "Set Name": "50 Count (Pack of 1)",
+      "Global Trade Identification Number": "00670875174139",
+      "Manufacturer": "Clean Skin Club",
+      "Age Range Description": "Teen",
+      "Model Number": "CSC CT",
+      "Manufacturer Part Number": "CSC CT",
+      "Color": "Original",
+      "Pattern": "50 count (1 pack of 50 ct)",
+      "Material Type": "Bamboo, Paper",
+      "Size": "50 Count (Pack of 1)",
+      "Unit Count": "50 Count",
+      "Item Weight": "11.68 ounces",
+      "Other Special Features of the Product": "100% Biobased, Dermatologist Tested and Approved, Maintains Healthy Skin Barrier"
+    },
+    "variants": [
+      {
+        "asin": "B0GJJ3GZB4",
+        "dimensions": {
+          "color": "Sensitive Skin",
+          "set": "100 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0FHRCCPRV",
+        "dimensions": {
+          "color": "Sensitive Skin",
+          "set": "50 Count (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0GJK587WH",
+        "dimensions": {
+          "color": "Healthy Aging",
+          "set": "100 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B08129P1SC",
+        "dimensions": {
+          "color": "Original",
+          "set": "300 Count (Pack of 6)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B07PBXXNCY",
+        "dimensions": {
+          "color": "Original",
+          "set": "50 Count (Pack of 1)"
+        },
+        "isSelected": true
+      },
+      {
+        "asin": "B0812B1FMQ",
+        "dimensions": {
+          "color": "Original",
+          "set": "100 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0H1KYNSYQ",
+        "dimensions": {
+          "color": "Sensitive Skin Discovery Kit",
+          "set": "60 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B09YVN3QVX",
+        "dimensions": {
+          "color": "Original",
+          "set": "200 Count (Pack of 4)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0H7Z946VC",
+        "dimensions": {
+          "color": "Healthy Aging",
+          "set": "200 Count (Pack of 4)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F5854MG8",
+        "dimensions": {
+          "color": "Blemish Control",
+          "set": "50 Count (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0GJJZRM1G",
+        "dimensions": {
+          "color": "Blemish Control",
+          "set": "100 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0H1L286ZK",
+        "dimensions": {
+          "color": "Original",
+          "set": "60 Count (Pack of 2)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F4GPMC2M",
+        "dimensions": {
+          "color": "Healthy Aging",
+          "set": "50 Count (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0H1L3BWXY",
+        "dimensions": {
+          "color": "Healthy Aging Discovery Kit",
+          "set": "60 Count (Pack of 2)"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 14,
+    "sellerName": "CLEAN SKIN CLUB",
+    "sellerId": "A29I3OC8NFK8U6",
+    "shipsFrom": "Amazon",
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery Saturday, December 12 on orders shipped by Amazon over $25",
+    "offerSnapshot": {
+      "status": "success",
+      "completeness": "counts_consistent",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:45.024Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 1,
+      "returnedCount": 1,
+      "emittedCount": 1,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": "A29I3OC8NFK8U6",
+          "sellerName": "CLEAN SKIN CLUB",
+          "sellerRating": 4.5,
+          "sellerRatingsTotal": 9100,
+          "sellerPositivePercent": 90,
+          "price": 17.95,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 17.95,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": true,
+          "featuredOffer": true,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B07PBXXNCY"
+        }
+      ],
+      "warnings": []
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews"
+      ],
+      "missingFields": [],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B07GKVBQDG:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B07GKVBQDG:us:default:default",
+    "asin": "B07GKVBQDG",
+    "requestedAsin": "B07GKVBQDG",
+    "parentAsin": "B0D2PL6C4X",
+    "url": "https://www.amazon.com/dp/B07GKVBQDG",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Phoenix 85001",
+    "observedAt": "2026-12-07T10:58:44.376Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "Neutrogena Makeup Remover Towelettes, Daily Single Face Towelettes, 20 Ct",
+    "brand": null,
+    "manufacturer": "Johnson & Johnson",
+    "category": "Cloths & Towelettes",
+    "categoryPath": [
+      "Beauty & Personal Care",
+      "Skin Care",
+      "Face",
+      "Cleansers",
+      "Cloths & Towelettes"
+    ],
+    "currentPrice": 5.97,
+    "listPrice": 8.29,
+    "currency": "USD",
+    "priceRaw": "$5.97 with 28 percent savings",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.8,
+    "ratingsCount": 76239,
+    "boughtInPastMonth": "100K+ bought in past month",
+    "isAmazonChoice": true,
+    "bestSellerRanks": [
+      {
+        "rank": 15,
+        "category": "Beauty & Personal Care"
+      },
+      {
+        "rank": 2,
+        "category": "Makeup Cleansing Wipes"
+      },
+      {
+        "rank": 3,
+        "category": "Facial Cleansing Cloths & Towelettes"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/41ZZCDYrocL._SY300_SX300_QL70_FMwebp_.jpg",
+      "https://m.media-amazon.com/images/I/71XBVncqBGL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81fcDLjtbDL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81I1FhWyLML._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/817wTSgexNL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71XY01RMGwL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71zuS58Q12L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71rDGjSgvoL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/718ZnDXxj5L._SL1500_.jpg"
+    ],
+    "featureBullets": [
+      "Tough on makeup, gentle on skin: Hypoallergenic makeup remover towelettes gently remove up to 99% of dirt, including waterproof mascara, and lift away oil and impurities",
+      "100% plant-based cloths: Patented cleansing technology formulated with hyaluronic acid, a triple emollient blend, and micellar water to lift away dirt and impurities with no disruption to the skin barrier",
+      "Ophthalmologist-tested wipes: Gentle enough for sensitive skin and the delicate eye area; clinically proven to deliver skin that feels refreshingly clean and soft",
+      "Anytime, anywhere clean: These travel-sized micellar water makeup remover wipes for face are small enough to fit easily into purses and travel bags for superior makeup removal on the go",
+      "Dermatologist recommended: From the Neutrogena Hydro Boost line, pair these makeup remover wipes with a lightweight Neutrogena moisturizer and face serum for a complete daily regimen"
+    ],
+    "specifications": {
+      "Skin Type": "All",
+      "Other Special Features of the Product": "Alcohol Free",
+      "Product Benefits": "Cleansing",
+      "Item Form": "Wipes",
+      "Scent Name": "Unscented",
+      "Active Ingredients": "menthol",
+      "Target Use Body Part": "Face",
+      "Package Type Name": "Pouch",
+      "Brand Name": "Neutrogena",
+      "Age Range Description": "Adult",
+      "Item Highlight": "Makeup Remover, Makeup Removing Cleansing Wipes, Suitable for Dirt & Oil Removal, Alcohol-Free",
+      "Color": "blue",
+      "UPC": "070501111253",
+      "Global Trade Identification Number": "00070501111253",
+      "Item Type Name": "Neutrogena Makeup Remover Facial Cleansing Towelette Singles, Daily Face Wipes to Remove Dirt, Oil, Makeup & Waterproof Mascara, Gentle, Alcohol-Free, Individually Wrapped, 20 ct",
+      "Model Number": "SG_B07GKVBQDG_US",
+      "Manufacturer": "Johnson & Johnson",
+      "Manufacturer Part Number": "1597430",
+      "Material Features": "Plant Based",
+      "Material Type": "Plant Based",
+      "Material Type Free": "Paraben Free, Phthalate Free, Soap Free",
+      "Unit Count": "20 Count",
+      "Number of Items": "1",
+      "Item Dimensions": "3.31 x 6.22 x 7.48 inches",
+      "Item Weight": "0.39 g",
+      "Recommended Uses For Product": "Facial Cleansing"
+    },
+    "variants": [
+      {
+        "asin": "B07WNH32N3",
+        "dimensions": {
+          "style": "Fragrance Free",
+          "size": "20 Count (Pack of 1)"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B07GKVBQDG",
+        "dimensions": {
+          "style": "Original",
+          "size": "20 Count (Pack of 1)"
+        },
+        "isSelected": true
+      },
+      {
+        "asin": "B0GHCWWD88",
+        "dimensions": {
+          "style": "Fragrance Free",
+          "size": "20 Count (Pack of 12)"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 3,
+    "sellerName": "Amazon.com",
+    "sellerId": null,
+    "shipsFrom": null,
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery December 20 - 23 on orders shipped by Amazon over $25",
+    "offerSnapshot": {
+      "status": "failed",
+      "completeness": "partial",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:45.180Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 1,
+      "returnedCount": 0,
+      "emittedCount": 0,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "none_flagged",
+      "offers": [],
+      "warnings": [
+        "fewer_offers_returned_than_reported",
+        "no_offers_parsed"
+      ]
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews",
+        "offer_snapshot_not_current_previous_state_kept"
+      ],
+      "missingFields": [
+        "brand"
+      ],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B0HJ95JL6Z:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B0HJ95JL6Z:us:default:default",
+    "asin": "B0HJ95JL6Z",
+    "requestedAsin": "B0HJ95JL6Z",
+    "parentAsin": "B0HJ9BXZF6",
+    "url": "https://www.amazon.com/dp/B0HJ95JL6Z",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Reston 20190",
+    "observedAt": "2026-12-07T10:58:45.412Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "Ember Mug 3 Smart Heated Coffee Mug Temperature Control, 14 oz, Sage Green",
+    "brand": null,
+    "manufacturer": "Ember",
+    "category": "Cups & Mugs",
+    "categoryPath": [
+      "Home & Kitchen",
+      "Kitchen & Dining",
+      "Storage & Organization",
+      "Thermoses",
+      "Insulated Beverage Containers",
+      "Cups & Mugs"
+    ],
+    "currentPrice": 99.99,
+    "listPrice": 149.95,
+    "currency": "USD",
+    "priceRaw": "$99.99 with 33 percent savings",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.1,
+    "ratingsCount": 200,
+    "boughtInPastMonth": "5K+ bought in past month",
+    "isAmazonChoice": true,
+    "bestSellerRanks": [
+      {
+        "rank": 52,
+        "category": "Kitchen & Dining"
+      },
+      {
+        "rank": 1,
+        "category": "Insulated Cups & Mugs"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/51nD2-Z9uNL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "https://m.media-amazon.com/images/I/51nD2-Z9uNL._AC_SL1254_.jpg",
+      "https://m.media-amazon.com/images/I/61t6xn8Lr2L._AC_SL1254_.jpg",
+      "https://m.media-amazon.com/images/I/719x11lqdpL._AC_SL1254_.jpg",
+      "https://m.media-amazon.com/images/I/61B-W1cTExL._AC_SL1254_.jpg",
+      "https://m.media-amazon.com/images/I/61K1FDRWYqL._AC_SL1254_.jpg",
+      "https://m.media-amazon.com/images/I/71qI7naGyoL._AC_SL1254_.jpg",
+      "https://m.media-amazon.com/images/I/71VaMoaf9EL._AC_SL1254_.jpg",
+      "https://m.media-amazon.com/images/I/61X2jRgHMjL._AC_SL1254_.jpg"
+    ],
+    "featureBullets": [
+      "PERFECT TEMPERATURE IN EVERY SIP: Set it once and forget it. This temperature control smart mug holds coffee, tea, or hot chocolate at the exact degree you choose, so your last sip is as good as your first. No reheating, no cold coffee at the bottom.",
+      "DISHWASHER SAFE: The first Ember Smart Mug you can put straight in the dishwasher. No more careful hand-washing at the sink. Now you can load it into the top rack and it'll come out clean and ready to go.",
+      "NO APP REQUIRED: Set your temperature directly on the mug, or fine-tune it in the Ember app if you prefer. Either way it remembers where you left it. Indicator lights show the battery level while charging, so you always know how much heat is left.",
+      "UP TO 3 HOURS CORDLESS, ALL DAY ON THE COASTER: The included sipping lid holds heat in and pushes battery life up to 3 hours on one charge. Carry this rechargeable coffee mug from the kitchen to your desk, then set it on the coaster to stay hot all day.",
+      "THREE SIZES AVAILABLE: Choose 10, 14, or 16 oz. A stainless steel coffee mug built to last, shipping with the sipping lid and charging coaster in the box, which makes it an easy gift for the coffee and tea drinkers in your life."
+    ],
+    "specifications": {
+      "Brand Name": "Ember",
+      "Recommended Uses For Product": "Home",
+      "Included Components": "Coaster, Lid",
+      "Specific Uses For Product": "Hot Drinks",
+      "Manufacturer": "Ember",
+      "UPC": "810011403109",
+      "Model Number": "CM251415AM",
+      "Manufacturer Part Number": "CM251415AM",
+      "Other Special Features of the Product": "Dishwasher Safe, Insulated",
+      "Color": "Sage Green",
+      "Product Style": "Modern",
+      "Shape": "Round",
+      "Pattern": "Solid",
+      "Material Type": "Stainless Steel",
+      "Product Care Instructions": "Dishwasher Safe",
+      "Material Features": "Dishwasher safe",
+      "Reusability": "Reusable",
+      "Capacity": "14 fluid ounces",
+      "Unit Count": "1 Count",
+      "Number of Items": "1",
+      "Size": "14 Ounces"
+    },
+    "variants": [
+      {
+        "asin": "B0HJ96C56W",
+        "dimensions": {
+          "color": "Lavender",
+          "size": "14 Ounces"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HJ95MZ6W",
+        "dimensions": {
+          "color": "White",
+          "size": "10 Ounces"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HJ95JL6Z",
+        "dimensions": {
+          "color": "Sage Green",
+          "size": "14 Ounces"
+        },
+        "isSelected": true
+      },
+      {
+        "asin": "B0HJ999K86",
+        "dimensions": {
+          "color": "Stainless",
+          "size": "10 Ounces"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HJ97R1G9",
+        "dimensions": {
+          "color": "Stainless",
+          "size": "14 Ounces"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HM9MSSL1",
+        "dimensions": {
+          "color": "Black",
+          "size": "16 Ounces"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0GY9Q8PD8",
+        "dimensions": {
+          "color": "Matcha Green",
+          "size": "14 Ounces"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HJ927GMK",
+        "dimensions": {
+          "color": "Powder Blue",
+          "size": "14 Ounces"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HL1VYJM1",
+        "dimensions": {
+          "color": "Sandstone",
+          "size": "14 Ounces"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HJ98VLSK",
+        "dimensions": {
+          "color": "Salt Blue",
+          "size": "14 Ounces"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HJ98PDWM",
+        "dimensions": {
+          "color": "Black",
+          "size": "10 Ounces"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HJ92GF5B",
+        "dimensions": {
+          "color": "White",
+          "size": "14 Ounces"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HJ9BDL5G",
+        "dimensions": {
+          "color": "Black",
+          "size": "14 Ounces"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 13,
+    "sellerName": "Ember Technologies",
+    "sellerId": "A2TZSN62RBMLOR",
+    "shipsFrom": "Amazon",
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery December 12 - 15",
+    "offerSnapshot": {
+      "status": "success",
+      "completeness": "counts_consistent",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:46.364Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 2,
+      "returnedCount": 2,
+      "emittedCount": 2,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": "A2TZSN62RBMLOR",
+          "sellerName": "Ember Technologies",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 1697,
+          "sellerPositivePercent": 96,
+          "price": 99.99,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 99.99,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": true,
+          "deliveryDate": "December 12 - 15",
+          "offerAsin": "B0HJ95JL6Z"
+        },
+        {
+          "position": 2,
+          "sellerId": "A2TZSN62RBMLOR",
+          "sellerName": "Ember Technologies",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 1697,
+          "sellerPositivePercent": 96,
+          "price": 149.95,
+          "currency": "USD",
+          "shippingPrice": 5.52,
+          "landedPrice": 155.47,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Monday, December 14",
+          "offerAsin": "B0HJ95JL6Z"
+        }
+      ],
+      "warnings": []
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews"
+      ],
+      "missingFields": [
+        "brand"
+      ],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B0HC753Q29:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B0HC753Q29:us:default:default",
+    "asin": "B0HC753Q29",
+    "requestedAsin": "B0HC753Q29",
+    "parentAsin": "B0HPH6NVFB",
+    "url": "https://www.amazon.com/dp/B0HC753Q29",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Phoenix 85001",
+    "observedAt": "2026-12-07T10:58:47.781Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "Ninja Nutri-Plus Personal Blender, 900PW, (3) 20oz Cups, Blue, BN301BLBRN",
+    "brand": null,
+    "manufacturer": "SharkNinja",
+    "category": "Personal Size Blenders",
+    "categoryPath": [
+      "Home & Kitchen",
+      "Kitchen & Dining",
+      "Small Appliances",
+      "Blenders",
+      "Personal Size Blenders"
+    ],
+    "currentPrice": 64.99,
+    "listPrice": 89.99,
+    "currency": "USD",
+    "priceRaw": "$64.99 with 28 percent savings",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.6,
+    "ratingsCount": 6328,
+    "boughtInPastMonth": "3K+ bought in past month",
+    "isAmazonChoice": true,
+    "bestSellerRanks": [
+      {
+        "rank": 2283,
+        "category": "Kitchen & Dining"
+      },
+      {
+        "rank": 11,
+        "category": "Personal Size Blenders"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/717AyxuZunL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "https://m.media-amazon.com/images/I/717AyxuZunL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81oj5JvL+QL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71qAUuUx8eL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81W6O9EIuLL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81zTgG+Xi6L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81HY20SZRIL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81hRN4gUlDL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71JZ0Fn7i1L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71WK-8Wjb1L._AC_SL1500_.jpg"
+    ],
+    "featureBullets": [
+      "POWERFUL BLENDING: The intuitive 900-peak-watt push-to-blend motor base powers through everything inside the cup to give you the best of Ninja blending.",
+      "PRO EXTRACTOR BLADES ASSEMBLY: Easily crushes ice and breaks down whole fruits and veggies to create nutrient extractions*. *Extract a drink containing vitamins and nutrients from fruits and vegetables",
+      "BLEND TO-GO: Blend directly in one of the three included 20 oz. Ninja To-Go Cups and then twist on a Spout Lid to enjoy. Twist on a Storage Lid to store your creations.",
+      "PUSH-TO-BLEND: Manually pulse to easily crush ice, seeds & frozen ingredients.",
+      "DISHWASHER SAFE PARTS: Cups, lids, and blade assembly are top-rack dishwasher safe.",
+      "WHAT'S INCLUDED: 900-Peak-Watt Motor, (3) 20 oz. To-Go Cups, (2) Spout Lids & (1) Storage Lid"
+    ],
+    "specifications": {
+      "Brand Name": "Ninja",
+      "Included Components": "(1) Storage Lid, (2) Spout Lids, (3) 20 oz To-Go Cups, 900 Wat Blender Base, Pro Extractor Blades Assembly",
+      "Recommended Uses For Product": "Blending, Ice Crush",
+      "UPC": "622356753326",
+      "Number of Items": "1",
+      "Number of Packs": "1",
+      "Unit Count": "1 Count",
+      "Container Count": "3",
+      "Manufacturer": "SharkNinja",
+      "Item Type Name": "Nutri-Blender Plus Compact, 900-Peak-Watt Motor, Blue",
+      "Model Number": "BN301BLBRN",
+      "Part Number": "BN301BLBRN",
+      "Other Special Features of the Product": "Programmable",
+      "Power Source": "ac_dc",
+      "Wattage": "900 watts",
+      "Number of Speeds": "3",
+      "Voltage": "120 volts",
+      "Controls Type": "Push Button",
+      "Capacity": "1.3 pounds",
+      "Item Dimensions D x W x H": "4.7\"D x 4.7\"W x 13.8\"H",
+      "Item Weight": "5.3 pounds",
+      "Material": "Plastic",
+      "Material Type Free": "BPA Free",
+      "Blade Material": "Stainless Steel",
+      "Container Material": "Plastic",
+      "Color": "Blue",
+      "Style": "Push to blend + 3 cups (Blue)"
+    },
+    "variants": [
+      {
+        "asin": "B0HC7K69ZG",
+        "dimensions": {
+          "color": "Taupe"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HC753Q29",
+        "dimensions": {
+          "color": "Blue"
+        },
+        "isSelected": true
+      },
+      {
+        "asin": "B0HC7BQSH2",
+        "dimensions": {
+          "color": "Pink"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B08QZWDLP4",
+        "dimensions": {
+          "color": "Silver"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 4,
+    "sellerName": "Amazon.com",
+    "sellerId": null,
+    "shipsFrom": null,
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery Tuesday, December 15",
+    "offerSnapshot": {
+      "status": "success",
+      "completeness": "counts_consistent",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:48.975Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 1,
+      "returnedCount": 1,
+      "emittedCount": 1,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": null,
+          "sellerName": "Amazon",
+          "sellerRating": null,
+          "sellerRatingsTotal": null,
+          "sellerPositivePercent": null,
+          "price": 64.99,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 64.99,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": true,
+          "featuredOffer": true,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0HC753Q29"
+        }
+      ],
+      "warnings": []
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews"
+      ],
+      "missingFields": [
+        "brand"
+      ],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B0GYDCV3DM:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B0GYDCV3DM:us:default:default",
+    "asin": "B0GYDCV3DM",
+    "requestedAsin": "B0GYDCV3DM",
+    "parentAsin": "B0HTJT3TZ5",
+    "url": "https://www.amazon.com/dp/B0GYDCV3DM",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Salt Lake... 84138",
+    "observedAt": "2026-12-07T10:58:50.685Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "Wireless Meat Thermometer Bluetooth, 6-Sensor, ±1°F Accuracy",
+    "brand": "Meatmeet",
+    "manufacturer": "Meatmeet",
+    "category": "Meat",
+    "categoryPath": [
+      "Home & Kitchen",
+      "Kitchen & Dining",
+      "Kitchen Utensils & Gadgets",
+      "Thermometers & Timers",
+      "Meat"
+    ],
+    "currentPrice": 34.99,
+    "listPrice": 49.99,
+    "currency": "USD",
+    "priceRaw": "$34.99 with 30 percent savings",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.3,
+    "ratingsCount": 1243,
+    "boughtInPastMonth": "10K+ bought in past month",
+    "isAmazonChoice": true,
+    "bestSellerRanks": [
+      {
+        "rank": 320,
+        "category": "Kitchen & Dining"
+      },
+      {
+        "rank": 4,
+        "category": "Meat Thermometers & Timers"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/41HKxXtQE5L._SX342_SY445_QL70_FMwebp_.jpg",
+      "https://m.media-amazon.com/images/I/61oj1PK2+mL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71be7GKisRL._SL1254_.jpg",
+      "https://m.media-amazon.com/images/I/71DTSlth6ZL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71qI0W6jl0L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71Os3+7WAeL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/717w4Fl-rjL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81njL20kbfL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/717x04N8uCL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61RX-KWfb1L._SL1500_.jpg"
+    ],
+    "featureBullets": [
+      "6 Sensors for Precise Cooking: The meat thermometer probe features 5 internal sensors and 1 ambient sensor to monitor both food and cooking temperatures. With ±1°F internal accuracy, you can cook steak, chicken, brisket, and more with confidence.",
+      "Oven & Grill Temperatures up to 662°F (350°C): Keep the probe inserted in meat with the safety notch fully covered. The in-meat section withstands up to 221°F (105°C). Printed Manual Correction: The probe CAN remain in the oven or grill during cooking. Never heat it without inserting it into food.",
+      "Bluetooth 5.4 App Monitoring: Connect the wireless meat probe to the Meatmeet App via Bluetooth 5.4 to track temperatures, follow cooking progress, and receive alerts while within Bluetooth range. The bluetooth meat thermometer with smart base also provides an audible alert when cooking is complete.",
+      "Ultra-Thin, Heat-Resistant Probe: The wireless meat thermometer 0.19-inch thin probe minimizes puncture marks while reaching the center of your food. Its stainless-steel and ceramic construction withstands ambient temperatures up to 662°F for high-heat grilling and searing.",
+      "IPX8 Waterproof and Easy to Clean: The wireless thermometer for grilling, smoking, oven cooking, deep frying, air frying, and sous vide. The IPX8 waterproof probe rinses clean after use and is made for everyday cooking.",
+      "Magnetic Base for Easy Storage: The magnetic base securely holds the wireless probes for convenient storage between cooks. Simply place the probes back on the base after use for a clean, organized setup.",
+      "AI Guidance for Every Cook: In the Meatmeet App, select your meat type, preferred cooking time, flavor preferences, and cooking method. The AI feature creates a personalized recipe with step-by-step instructions to guide you from preparation to serving.",
+      "Quick Charging, Easy Power Replacement: A 5-minute charge provides up to 8 hours of meat probe use, and a full charge takes about 35 minutes. The magnetic base uses 2 replaceable AAA batteries with a tool-free battery cover for convenient everyday use.",
+      "Reliable Support: Whether you’re smoking brisket or grilling steak, cook with confidence knowing your Meatmeet Pro 2026 is backed by a 1-year warranty and responsive customer support whenever you need help."
+    ],
+    "specifications": {
+      "Additional Features": "AI-Guided Cooking, Alarm, Bluetooth 5.4 Connectivity, IPX8 Waterproof Probe, Replaceable AAA Batteries",
+      "Display Type": "Digital",
+      "Connectivity Technology": "Bluetooth",
+      "Power Source": "Battery Powered",
+      "Number of Batteries": "2 AAA batteries required. (included)",
+      "Upper Temperature Range": "662 °F",
+      "Response Time": "1 seconds",
+      "Reusability": "Reusable",
+      "Indoor Outdoor Usage": "Indoor, Outdoor",
+      "Outer Material": "stainless-steel and ceramic",
+      "Product Care Instructions": "Machine Wash",
+      "Unit Count": "1 Count",
+      "Item Length": "7.1 inches",
+      "Number of Packs": "1",
+      "Brand Name": "Meatmeet",
+      "Age Range Description": "Adult",
+      "Included Components": "Booster、Probe、Charging Cable、User Manual",
+      "Model Name": "Meatmeet Pro 2026",
+      "Model": "Meatmeet Pro 2026",
+      "Manufacturer": "Meatmeet",
+      "Warranty Description": "1-year warranty",
+      "Part Number": "Meatmeet Pro 2026",
+      "Color": "Grey",
+      "Style Name": "Contemporary",
+      "Specification Met": "FCC"
+    },
+    "variants": [
+      {
+        "asin": "B0GYDCV3DM",
+        "dimensions": {
+          "color": "Grey"
+        },
+        "isSelected": true
+      },
+      {
+        "asin": "B0F3X7M2LM",
+        "dimensions": {
+          "color": "Deep Grey"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 2,
+    "sellerName": "Meatmeet",
+    "sellerId": "A1ZS1G957EEH1Y",
+    "shipsFrom": "Amazon",
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery Saturday, December 12",
+    "offerSnapshot": {
+      "status": "success",
+      "completeness": "counts_consistent",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:52.774Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 6,
+      "returnedCount": 7,
+      "emittedCount": 7,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": "A1ZS1G957EEH1Y",
+          "sellerName": "Meatmeet",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 74,
+          "sellerPositivePercent": 100,
+          "price": 34.99,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 34.99,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": true,
+          "featuredOffer": true,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0GYDCV3DM"
+        },
+        {
+          "position": 2,
+          "sellerId": "A1ZS1G957EEH1Y",
+          "sellerName": "Meatmeet",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 74,
+          "sellerPositivePercent": 100,
+          "price": 39.99,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 39.99,
+          "condition": "Used - Acceptable",
+          "isNew": false,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0GYDCV3DM"
+        },
+        {
+          "position": 3,
+          "sellerId": null,
+          "sellerName": "Amazon",
+          "sellerRating": null,
+          "sellerRatingsTotal": null,
+          "sellerPositivePercent": null,
+          "price": null,
+          "currency": null,
+          "shippingPrice": null,
+          "landedPrice": null,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": null,
+          "offerAsin": "B0GYDCV3DM"
+        },
+        {
+          "position": 4,
+          "sellerId": "A1ZS1G957EEH1Y",
+          "sellerName": "Meatmeet",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 74,
+          "sellerPositivePercent": 100,
+          "price": 44.99,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 44.99,
+          "condition": "Used - Very Good",
+          "isNew": false,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "December 17 - 21",
+          "offerAsin": "B0GYDCV3DM"
+        },
+        {
+          "position": 5,
+          "sellerId": "A1ZS1G957EEH1Y",
+          "sellerName": "Meatmeet",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 74,
+          "sellerPositivePercent": 100,
+          "price": 47.49,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 47.49,
+          "condition": "Used - Like New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": true,
+          "featuredOffer": false,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0GYDCV3DM"
+        },
+        {
+          "position": 6,
+          "sellerId": "A1ZS1G957EEH1Y",
+          "sellerName": "Meatmeet",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 74,
+          "sellerPositivePercent": 100,
+          "price": 47.49,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 47.49,
+          "condition": "Used - Like New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0GYDCV3DM"
+        },
+        {
+          "position": 7,
+          "sellerId": "A1ZS1G957EEH1Y",
+          "sellerName": "Meatmeet",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 74,
+          "sellerPositivePercent": 100,
+          "price": 47.49,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 47.49,
+          "condition": "Used - Like New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "December 21 - 29",
+          "offerAsin": "B0GYDCV3DM"
+        }
+      ],
+      "warnings": []
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews"
+      ],
+      "missingFields": [],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B0HGTMX8ZF:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B0HGTMX8ZF:us:default:default",
+    "asin": "B0HGTMX8ZF",
+    "requestedAsin": "B0HGTMX8ZF",
+    "parentAsin": "B0HQ7CJFG2",
+    "url": "https://www.amazon.com/dp/B0HGTMX8ZF",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to New York 10001",
+    "observedAt": "2026-12-07T10:58:51.991Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "YETI Rambler 20 oz Travel Mug 2.0, Stainless Steel, Leakproof, Navy",
+    "brand": null,
+    "manufacturer": "YETI",
+    "category": "Cups & Mugs",
+    "categoryPath": [
+      "Home & Kitchen",
+      "Kitchen & Dining",
+      "Storage & Organization",
+      "Thermoses",
+      "Insulated Beverage Containers",
+      "Cups & Mugs"
+    ],
+    "currentPrice": 40,
+    "listPrice": null,
+    "currency": "USD",
+    "priceRaw": "$40.00",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.8,
+    "ratingsCount": 30,
+    "boughtInPastMonth": "1K+ bought in past month",
+    "isAmazonChoice": true,
+    "bestSellerRanks": [
+      {
+        "rank": 419,
+        "category": "Kitchen & Dining"
+      },
+      {
+        "rank": 12,
+        "category": "Insulated Cups & Mugs"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/61hDLxafHNL._AC_SY300_SX300_QL70_FMwebp_.jpg",
+      "https://m.media-amazon.com/images/I/61hDLxafHNL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61MyF8e7bZL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61LAuLLjoDL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61R1A5a-UYL._AC_SL1500_.jpg"
+    ],
+    "featureBullets": [
+      "COFFEE ON LOCK: Rambler Travel Mug commits to your morning ritual, combining the comfort of a handled mug with the confidence to toss it in your bag",
+      "100% LEAKPROOF: Stronghold Leakproof Lid slides to lock in every last drop, so potholes, sharp turns, and packed days don't get a say",
+      "DOUBLE-WALL VACUUM INSULATION: Keeps your drink ice-cold for hours, even on the hottest days. Whether you’re out on the job site or catching rays at the beach, it won’t sweat, leak, or let you down",
+      "CUPHOLDER COMPATIBLE: So you can have your go-to within reach",
+      "DISHWASHER SAFE: because no one needs more work to do"
+    ],
+    "specifications": {
+      "Brand Name": "YETI",
+      "Recommended Uses For Product": "Home, Sports, Travel, Work",
+      "Included Components": "Lid",
+      "Specific Uses For Product": "Cold Drinks, Hot Drinks",
+      "Manufacturer": "YETI",
+      "UPC": "888830613108",
+      "Model Number": "21071508126",
+      "Manufacturer Part Number": "21071508126",
+      "Other Special Features of the Product": "Car Cupholder Compatible, Double Wall, Ergonomic Handle, Leak Proof, Vacuum Insulated",
+      "Color": "Navy",
+      "Shape": "Cylindrical",
+      "Pattern": "Solid",
+      "Material Type": "Stainless Steel",
+      "Product Care Instructions": "Dishwasher Safe, Machine Wash",
+      "Material Features": "Insulated, Rust Resistant",
+      "Reusability": "Reusable",
+      "Capacity": "30 fluid ounces",
+      "Unit Count": "1 Count",
+      "Item Dimensions W x H": "4.9\"W x 5.55\"H",
+      "Number of Items": "1",
+      "Size": "30 Ounces"
+    },
+    "variants": [
+      {
+        "asin": "B0HGTMX8ZF",
+        "dimensions": {
+          "color": "Navy"
+        },
+        "isSelected": true
+      },
+      {
+        "asin": "B0HGN3BMQ2",
+        "dimensions": {
+          "color": "Royal Blue"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HGGQ8LBJ",
+        "dimensions": {
+          "color": "Olive/King Crab Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HGSX4DZV",
+        "dimensions": {
+          "color": "Pampa Green"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HGTQQVV6",
+        "dimensions": {
+          "color": "Stag Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HGG8WMQQ",
+        "dimensions": {
+          "color": "Cape Taupe"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HGTG65Z1",
+        "dimensions": {
+          "color": "Rescue Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HGT6YLDT",
+        "dimensions": {
+          "color": "White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0HGTF8RMD",
+        "dimensions": {
+          "color": "Black"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 9,
+    "sellerName": "YETI Authorized",
+    "sellerId": "A3VZHMRV3J141P",
+    "shipsFrom": "Amazon",
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery Saturday, December 12",
+    "offerSnapshot": {
+      "status": "success",
+      "completeness": "counts_consistent",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:52.866Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 4,
+      "returnedCount": 4,
+      "emittedCount": 4,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": "A3VZHMRV3J141P",
+          "sellerName": "YETI Authorized",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 128112,
+          "sellerPositivePercent": 96,
+          "price": 40,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 40,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": true,
+          "featuredOffer": true,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0HGTMX8ZF"
+        },
+        {
+          "position": 2,
+          "sellerId": "A3VZHMRV3J141P",
+          "sellerName": "YETI Authorized",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 128112,
+          "sellerPositivePercent": 96,
+          "price": 40,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 40,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "December 14 - 16",
+          "offerAsin": "B0HGTMX8ZF"
+        },
+        {
+          "position": 3,
+          "sellerId": "A3W47N37X3NAZD",
+          "sellerName": "Lee's Value Vault",
+          "sellerRating": 3.5,
+          "sellerRatingsTotal": 8,
+          "sellerPositivePercent": 63,
+          "price": 60.01,
+          "currency": "USD",
+          "shippingPrice": 9.99,
+          "landedPrice": 70,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": true,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Thursday, December 31",
+          "offerAsin": "B0HGTMX8ZF"
+        },
+        {
+          "position": 4,
+          "sellerId": "A1J4K4IDFX16BR",
+          "sellerName": "EZ SHOP DEAL",
+          "sellerRating": 2,
+          "sellerRatingsTotal": 53,
+          "sellerPositivePercent": 25,
+          "price": 64.36,
+          "currency": "USD",
+          "shippingPrice": 9.99,
+          "landedPrice": 74.35,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Thursday, December 24",
+          "offerAsin": "B0HGTMX8ZF"
+        }
+      ],
+      "warnings": []
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews"
+      ],
+      "missingFields": [
+        "brand"
+      ],
+      "localization": "marketplace_default"
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "product",
+    "recordId": "US:B0BZXDFGSJ:us:default:default",
+    "observationId": "2iPOZTfUZUWUIo7ZI:US:B0BZXDFGSJ:us:default:default",
+    "asin": "B0BZXDFGSJ",
+    "requestedAsin": "B0BZXDFGSJ",
+    "parentAsin": "B0FCK8MX1X",
+    "url": "https://www.amazon.com/dp/B0BZXDFGSJ",
+    "marketplace": "US",
+    "domain": "com",
+    "country": "us",
+    "language": null,
+    "postalCode": null,
+    "deliveryLocation": "Delivering to Newark 14513",
+    "observedAt": "2026-12-07T10:58:52.870Z",
+    "sourceProvider": "scrapingdog",
+    "sourceEndpoint": "/amazon/product",
+    "title": "Under Armour Men's Charged Surge 4 Sneaker",
+    "brand": "Under Armour",
+    "manufacturer": "Under Armour",
+    "category": "Road Running",
+    "categoryPath": [
+      "Clothing, Shoes & Jewelry",
+      "Men",
+      "Shoes",
+      "Athletic",
+      "Running",
+      "Road Running"
+    ],
+    "currentPrice": 38.99,
+    "listPrice": 65,
+    "currency": "USD",
+    "priceRaw": "$38.99 with 40 percent savings",
+    "availability": "inStock",
+    "availabilityRaw": "In Stock",
+    "rating": 4.5,
+    "ratingsCount": 17143,
+    "boughtInPastMonth": "300+ bought in past month",
+    "isAmazonChoice": false,
+    "bestSellerRanks": [
+      {
+        "rank": 1001,
+        "category": "Clothing, Shoes & Jewelry"
+      },
+      {
+        "rank": 8,
+        "category": "Men's Road Running Shoes"
+      }
+    ],
+    "images": [
+      "https://m.media-amazon.com/images/I/61TVq0CDn7L._AC_SY395_SX395_QL70_FMwebp_.jpg",
+      "https://m.media-amazon.com/images/I/61TVq0CDn7L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61OAh281n3L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81kKcPbtYsL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71g8Na1eR6L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71fVypwCYJL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61ncUH8JYTL._AC_SL1500_.jpg"
+    ],
+    "featureBullets": [
+      "Breathable mesh upper with synthetic overlays for added structure & support",
+      "Enhanced cushioning around ankle collar for superior comfort",
+      "Deluxe Comfort System sockliner molds to your foot for ultimate step-in comfort",
+      "Charged Cushioning midsole provides all day comfort with responsiveness & durability",
+      "Durable rubber outsole provides traction & durability with flexibility where you need it for toe-off",
+      "Offset: 8mm"
+    ],
+    "specifications": {
+      "Color": "(001) Black/Anthracite/White",
+      "Occasion Type": "Jogging, Running, Workout",
+      "Heel Type": "No Heel",
+      "Toe Style": "Closed Toe",
+      "Occasion Lifestyle": "Athletic",
+      "Style Name": "Charged Surge 4",
+      "Pattern": "Solid",
+      "Theme": "Sport, Running, Comfort, Performance",
+      "Seasons": "Fall",
+      "Stitching Style": "Possibly Bar Tack or Back Stitch",
+      "Formality Level": "Casual",
+      "Special Features": "Breathable",
+      "Closure Type": "Lace-Up",
+      "Sport Type": "Running",
+      "Specific Uses For Product": "Sports",
+      "Shoe Type": "Athletic Shoe",
+      "Water Resistance Level": "Not Water Resistant",
+      "Strap Type": "lace_up",
+      "Insole Cushioning": "EVA foam",
+      "Cushioning Level": "moderate or high",
+      "Surface Recommendation": "Road",
+      "Lace Ends": "Plastic or metal needles",
+      "Lace Closure": "Eyelets",
+      "Pronation Correction": "Neutral",
+      "Outer Material": "Leather",
+      "liningdescription": "Network",
+      "Sole Material": "Rubber",
+      "Cleat Material Type": "Non Cleated",
+      "Material Fabric": "Synthetic",
+      "Brand": "Under Armour",
+      "Model Name": "Charged Surge 4",
+      "Style Number": "3027000-001",
+      "UPC": "196884999841",
+      "Number of Packs": "1",
+      "Import Designation": "Made in the USA or Imported",
+      "Global Trade Identification Number": "00196884999841",
+      "Unit Count": "1 Count",
+      "Manufacturer": "Under Armour",
+      "Number of Items": "1",
+      "Item Weight": "298 g",
+      "Item Type Name": "Running Shoe",
+      "Manufacturer Part Number": "3027000",
+      "Shoe Height Map": "Low Top",
+      "Fit to Size Sentiment": "fits true to size",
+      "Platform Height": "2 centimeters",
+      "Heel Drop": "8 millimeters"
+    },
+    "variants": [
+      {
+        "asin": "B0BZXYHJCN",
+        "dimensions": {
+          "size": "9",
+          "color": "(401) Academy/Academy/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DHYFDLL1",
+        "dimensions": {
+          "size": "11",
+          "color": "Mod Gray/Castlerock/Team Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZY38KW2",
+        "dimensions": {
+          "size": "12.5",
+          "color": "(101) Steel/Mod Gray/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXNKP64",
+        "dimensions": {
+          "size": "12.5",
+          "color": "(103) Gravel/Matrix Green/Vapor Green"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXMXTT2",
+        "dimensions": {
+          "size": "11",
+          "color": "(001) Black/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXLYG1V",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(800) Atomic/Titan Gray/Titan Gray"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXGM13J",
+        "dimensions": {
+          "size": "11",
+          "color": "(107) Castlerock/Red/Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXXR3TM",
+        "dimensions": {
+          "size": "8",
+          "color": "(001) Black/Anthracite/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXL2JL7",
+        "dimensions": {
+          "size": "12.5",
+          "color": "(104) Mod Gray/White/Team Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJSZT42B",
+        "dimensions": {
+          "size": "10.5 X-Wide",
+          "color": "(001) Black/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT48WLR",
+        "dimensions": {
+          "size": "8.5 X-Wide",
+          "color": "(002) Black/Anthracite/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJSV3NVF",
+        "dimensions": {
+          "size": "13 X-Wide",
+          "color": "(002) Black/Anthracite/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXH1SMW",
+        "dimensions": {
+          "size": "10",
+          "color": "(107) Castlerock/Red/Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXNX3X9",
+        "dimensions": {
+          "size": "11",
+          "color": "(300) Circuit Teal/Halo Gray/Hydro Teal"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JQQRQL",
+        "dimensions": {
+          "size": "8.5",
+          "color": "White/Hyper Green/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JHJKPT",
+        "dimensions": {
+          "size": "13",
+          "color": "Khaki Base/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXH1G5M",
+        "dimensions": {
+          "size": "11.5",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXP2BN5",
+        "dimensions": {
+          "size": "9",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXWG54W",
+        "dimensions": {
+          "size": "11.5",
+          "color": "(100) White/Halo Gray/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXWPQRK",
+        "dimensions": {
+          "size": "11.5",
+          "color": "(300) Circuit Teal/Halo Gray/Hydro Teal"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXNBLJ7",
+        "dimensions": {
+          "size": "12.5",
+          "color": "(400) Team Royal/White/Metallic Silver"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXQM2CB",
+        "dimensions": {
+          "size": "10",
+          "color": "(300) Circuit Teal/Halo Gray/Hydro Teal"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F4924L4C",
+        "dimensions": {
+          "size": "9.5",
+          "color": "Midnight Navy/Midnight Navy/Solar Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXJB5K1",
+        "dimensions": {
+          "size": "13",
+          "color": "(001) Black/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH5BTFFV",
+        "dimensions": {
+          "size": "11",
+          "color": "(323) Serpentine/Jasper Blue/Jasper Blue"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1CNBSTQ",
+        "dimensions": {
+          "size": "9.5",
+          "color": "(625) Cardinal/Cardinal/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXQDDB3",
+        "dimensions": {
+          "size": "11.5",
+          "color": "(102) White/Capri/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DHYDMMK2",
+        "dimensions": {
+          "size": "7",
+          "color": "Mod Gray/Castlerock/Team Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXXSBNX",
+        "dimensions": {
+          "size": "7",
+          "color": "(800) Atomic/Titan Gray/Titan Gray"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F4923WM4",
+        "dimensions": {
+          "size": "14",
+          "color": "White/Black/Green Mode"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT1HJ4S",
+        "dimensions": {
+          "size": "8",
+          "color": "(003) Black/Taxi/Taxi"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXJRR39",
+        "dimensions": {
+          "size": "8.5",
+          "color": "(103) Gravel/Matrix Green/Vapor Green"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CN1J2BZS",
+        "dimensions": {
+          "size": "9",
+          "color": "Racer Red/Cardinal/Cardinal"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F492ZB2L",
+        "dimensions": {
+          "size": "8.5",
+          "color": "White/Black/Green Mode"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXL27DQ",
+        "dimensions": {
+          "size": "11.5",
+          "color": "(001) Black/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXTB2RJ",
+        "dimensions": {
+          "size": "9",
+          "color": "(001) Black/Anthracite/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXQWGPL",
+        "dimensions": {
+          "size": "10",
+          "color": "(101) Steel/Mod Gray/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXLFK42",
+        "dimensions": {
+          "size": "10",
+          "color": "(102) White/Capri/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXQ1353",
+        "dimensions": {
+          "size": "10.5",
+          "color": "(300) Circuit Teal/Halo Gray/Hydro Teal"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXYL2G8",
+        "dimensions": {
+          "size": "10",
+          "color": "(400) Team Royal/White/Metallic Silver"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH5BLS94",
+        "dimensions": {
+          "size": "9",
+          "color": "(005) Black/Anthracite/Racer Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXGVZHF",
+        "dimensions": {
+          "size": "15",
+          "color": "(104) Mod Gray/White/Team Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXS1GHX",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(300) Circuit Teal/Halo Gray/Hydro Teal"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH58ZL6B",
+        "dimensions": {
+          "size": "7",
+          "color": "(203) Timberwolf Taupe/Taupe Dusk/Taupe Dusk"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DHYDM38B",
+        "dimensions": {
+          "size": "8",
+          "color": "Mod Gray/Castlerock/Team Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1J6N3GP",
+        "dimensions": {
+          "size": "7",
+          "color": "(110) White/Ether Blue/Ether Blue"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXRWX4W",
+        "dimensions": {
+          "size": "9.5",
+          "color": "(107) Castlerock/Red/Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DHYG56RY",
+        "dimensions": {
+          "size": "12",
+          "color": "Mod Gray/Castlerock/Team Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH59N8WJ",
+        "dimensions": {
+          "size": "12.5",
+          "color": "(005) Black/Anthracite/Racer Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT99ZC2",
+        "dimensions": {
+          "size": "11",
+          "color": "(003) Black/Taxi/Taxi"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F49168DX",
+        "dimensions": {
+          "size": "11.5",
+          "color": "White/Black/Green Mode"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JCHGYB",
+        "dimensions": {
+          "size": "8",
+          "color": "Khaki Base/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1CN528T",
+        "dimensions": {
+          "size": "10.5",
+          "color": "(625) Cardinal/Cardinal/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXGMQPT",
+        "dimensions": {
+          "size": "9.5",
+          "color": "(401) Academy/Academy/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH5CH857",
+        "dimensions": {
+          "size": "10.5",
+          "color": "(203) Timberwolf Taupe/Taupe Dusk/Taupe Dusk"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZY1JLWG",
+        "dimensions": {
+          "size": "9.5",
+          "color": "(001) Black/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1CMLD3S",
+        "dimensions": {
+          "size": "6",
+          "color": "(625) Cardinal/Cardinal/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F4932SMC",
+        "dimensions": {
+          "size": "13",
+          "color": "Midnight Navy/Midnight Navy/Solar Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT79QKN",
+        "dimensions": {
+          "size": "11.5 X-Wide",
+          "color": "(001) Black/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJTGBFCK",
+        "dimensions": {
+          "size": "14 X-Wide",
+          "color": "(300) Marine Od Green/Marine Od Green/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JBSRJ7",
+        "dimensions": {
+          "size": "12",
+          "color": "(044) Downpour Gray/Mod Gray/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DHYFR67S",
+        "dimensions": {
+          "size": "10.5",
+          "color": "Mod Gray/Castlerock/Team Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXJB5M2",
+        "dimensions": {
+          "size": "13",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F4936TBV",
+        "dimensions": {
+          "size": "8",
+          "color": "Midnight Navy/Midnight Navy/Solar Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXYJCMG",
+        "dimensions": {
+          "size": "15",
+          "color": "(103) Gravel/Matrix Green/Vapor Green"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXY8KS6",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(103) Gravel/Matrix Green/Vapor Green"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT69DNG",
+        "dimensions": {
+          "size": "11.5",
+          "color": "(003) Black/Taxi/Taxi"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JPTNXF",
+        "dimensions": {
+          "size": "10",
+          "color": "Khaki Base/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT821DC",
+        "dimensions": {
+          "size": "13 X-Wide",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1CPVLXL",
+        "dimensions": {
+          "size": "11",
+          "color": "(625) Cardinal/Cardinal/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXLGLR9",
+        "dimensions": {
+          "size": "8.5",
+          "color": "(300) Circuit Teal/Halo Gray/Hydro Teal"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXGVZFK",
+        "dimensions": {
+          "size": "10",
+          "color": "(001) Black/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXRX6JF",
+        "dimensions": {
+          "size": "9",
+          "color": "(800) Atomic/Titan Gray/Titan Gray"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT3N2ZP",
+        "dimensions": {
+          "size": "11.5 X-Wide",
+          "color": "(002) Black/Anthracite/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXJS8B4",
+        "dimensions": {
+          "size": "11",
+          "color": "(101) Steel/Mod Gray/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH5BVQ19",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(404) Washed Navy/Black/High Vis Yellow"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXQZB6R",
+        "dimensions": {
+          "size": "12.5",
+          "color": "(401) Academy/Academy/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH59FZ3H",
+        "dimensions": {
+          "size": "8",
+          "color": "(005) Black/Anthracite/Racer Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXQKRD6",
+        "dimensions": {
+          "size": "9.5",
+          "color": "(104) Mod Gray/White/Team Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH5L31NZ",
+        "dimensions": {
+          "size": "10.5",
+          "color": "(323) Serpentine/Jasper Blue/Jasper Blue"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1CMYVWT",
+        "dimensions": {
+          "size": "13.5",
+          "color": "(625) Cardinal/Cardinal/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT8Y43V",
+        "dimensions": {
+          "size": "9",
+          "color": "(302) Morph Green/Morph Green/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXNR5QJ",
+        "dimensions": {
+          "size": "8.5",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJTC9KWF",
+        "dimensions": {
+          "size": "8.5 X-Wide",
+          "color": "(001) Black/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT1GGVF",
+        "dimensions": {
+          "size": "7 X-Wide",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT633XN",
+        "dimensions": {
+          "size": "9 X-Wide",
+          "color": "(002) Black/Anthracite/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH59F92L",
+        "dimensions": {
+          "size": "9.5",
+          "color": "(323) Serpentine/Jasper Blue/Jasper Blue"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXH1J79",
+        "dimensions": {
+          "size": "8",
+          "color": "(401) Academy/Academy/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JJVX1K",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(110) White/Ether Blue/Ether Blue"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXQLWKW",
+        "dimensions": {
+          "size": "11",
+          "color": "(300) Marine Od Green/Marine Od Green/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXJMKY6",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXNWQXS",
+        "dimensions": {
+          "size": "14",
+          "color": "(101) Steel/Mod Gray/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXSJ3QY",
+        "dimensions": {
+          "size": "12",
+          "color": "(103) Gravel/Matrix Green/Vapor Green"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT665T8",
+        "dimensions": {
+          "size": "10 X-Wide",
+          "color": "(300) Marine Od Green/Marine Od Green/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT8DH9T",
+        "dimensions": {
+          "size": "10.5 X-Wide",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F493JYX8",
+        "dimensions": {
+          "size": "9.5",
+          "color": "White/Black/Green Mode"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D2H7NZNX",
+        "dimensions": {
+          "size": "7 X-Wide",
+          "color": "(101) White/White/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1CQJFMM",
+        "dimensions": {
+          "size": "4",
+          "color": "(625) Cardinal/Cardinal/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXTG5BD",
+        "dimensions": {
+          "size": "10",
+          "color": "(100) White/Halo Gray/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXWGTL4",
+        "dimensions": {
+          "size": "15",
+          "color": "(001) Black/Anthracite/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F344VH36",
+        "dimensions": {
+          "size": "11",
+          "color": "(035) Steel/Anthracite/Lumos Lime"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F493P3Y5",
+        "dimensions": {
+          "size": "9",
+          "color": "White/Black/Green Mode"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CN1FLM2V",
+        "dimensions": {
+          "size": "13",
+          "color": "Racer Red/Cardinal/Cardinal"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT87SSJ",
+        "dimensions": {
+          "size": "8 X-Wide",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F492ZB2W",
+        "dimensions": {
+          "size": "8.5",
+          "color": "Midnight Navy/Midnight Navy/Solar Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJTDDZ74",
+        "dimensions": {
+          "size": "8.5",
+          "color": "(003) Black/Taxi/Taxi"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXGMDT4",
+        "dimensions": {
+          "size": "10",
+          "color": "(401) Academy/Academy/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D2H8HP1F",
+        "dimensions": {
+          "size": "13 X-Wide",
+          "color": "(101) White/White/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CN1KMH87",
+        "dimensions": {
+          "size": "11",
+          "color": "Racer Red/Cardinal/Cardinal"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT8GKTK",
+        "dimensions": {
+          "size": "12.5 X-Wide",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT5HXB6",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(302) Morph Green/Morph Green/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH5BF3HS",
+        "dimensions": {
+          "size": "9.5",
+          "color": "(005) Black/Anthracite/Racer Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXJB8WF",
+        "dimensions": {
+          "size": "12.5",
+          "color": "(102) White/Capri/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1CNXJBT",
+        "dimensions": {
+          "size": "17",
+          "color": "(625) Cardinal/Cardinal/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXPSQJL",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(300) Marine Od Green/Marine Od Green/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D2H7QKK8",
+        "dimensions": {
+          "size": "17 X-Wide",
+          "color": "(101) White/White/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJTHLP8D",
+        "dimensions": {
+          "size": "12.5 X-Wide",
+          "color": "(300) Marine Od Green/Marine Od Green/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXBDPRX",
+        "dimensions": {
+          "size": "13",
+          "color": "(300) Marine Od Green/Marine Od Green/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXNX3Y5",
+        "dimensions": {
+          "size": "10.5",
+          "color": "(300) Marine Od Green/Marine Od Green/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH5BRCF4",
+        "dimensions": {
+          "size": "10",
+          "color": "(404) Washed Navy/Black/High Vis Yellow"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXNMHBS",
+        "dimensions": {
+          "size": "14",
+          "color": "(401) Academy/Academy/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JG72L1",
+        "dimensions": {
+          "size": "11.5",
+          "color": "Khaki Base/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH5BMNJG",
+        "dimensions": {
+          "size": "7",
+          "color": "(005) Black/Anthracite/Racer Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DHYDF6XP",
+        "dimensions": {
+          "size": "8.5",
+          "color": "Mod Gray/Castlerock/Team Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT59K47",
+        "dimensions": {
+          "size": "9.5",
+          "color": "(003) Black/Taxi/Taxi"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JKDJ1C",
+        "dimensions": {
+          "size": "7.5",
+          "color": "Khaki Base/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXXPV73",
+        "dimensions": {
+          "size": "10",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH59VB8H",
+        "dimensions": {
+          "size": "15",
+          "color": "(005) Black/Anthracite/Racer Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH58QZ1Y",
+        "dimensions": {
+          "size": "12.5",
+          "color": "(203) Timberwolf Taupe/Taupe Dusk/Taupe Dusk"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1CP6ZWG",
+        "dimensions": {
+          "size": "2.5",
+          "color": "(625) Cardinal/Cardinal/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F4945NGV",
+        "dimensions": {
+          "size": "10",
+          "color": "Midnight Navy/Midnight Navy/Solar Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXXVJMY",
+        "dimensions": {
+          "size": "12",
+          "color": "(401) Academy/Academy/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXXLXFY",
+        "dimensions": {
+          "size": "7",
+          "color": "(401) Academy/Academy/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXN71M6",
+        "dimensions": {
+          "size": "7",
+          "color": "(100) White/Halo Gray/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZY3C6CP",
+        "dimensions": {
+          "size": "8.5",
+          "color": "(400) Team Royal/White/Metallic Silver"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JND45M",
+        "dimensions": {
+          "size": "9",
+          "color": "White/Hyper Green/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT1SF53",
+        "dimensions": {
+          "size": "8",
+          "color": "(302) Morph Green/Morph Green/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXLG137",
+        "dimensions": {
+          "size": "9.5",
+          "color": "(101) Steel/Mod Gray/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1CQV64M",
+        "dimensions": {
+          "size": "12",
+          "color": "(625) Cardinal/Cardinal/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH5B36P2",
+        "dimensions": {
+          "size": "10.5",
+          "color": "(005) Black/Anthracite/Racer Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXS1CWL",
+        "dimensions": {
+          "size": "9.5",
+          "color": "(001) Black/Anthracite/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZY5JG8G",
+        "dimensions": {
+          "size": "15",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT1FC4M",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(402) Tech Blue/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXKSQJJ",
+        "dimensions": {
+          "size": "10.5",
+          "color": "(800) Atomic/Titan Gray/Titan Gray"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DM97DNPL",
+        "dimensions": {
+          "size": "7",
+          "color": "Steel Mod Gray White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXWPF42",
+        "dimensions": {
+          "size": "11.5",
+          "color": "(401) Academy/Academy/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F34FMFVW",
+        "dimensions": {
+          "size": "10",
+          "color": "(035) Steel/Anthracite/Lumos Lime"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXGSY7R",
+        "dimensions": {
+          "size": "13",
+          "color": "(100) White/Halo Gray/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXLMZ3V",
+        "dimensions": {
+          "size": "14",
+          "color": "(103) Gravel/Matrix Green/Vapor Green"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JGQZK3",
+        "dimensions": {
+          "size": "13",
+          "color": "White/Hyper Green/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F494MVPX",
+        "dimensions": {
+          "size": "9",
+          "color": "Midnight Navy/Midnight Navy/Solar Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXMTDXZ",
+        "dimensions": {
+          "size": "9",
+          "color": "(103) Gravel/Matrix Green/Vapor Green"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DHYF333L",
+        "dimensions": {
+          "size": "9",
+          "color": "Mod Gray/Castlerock/Team Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D2H8VRZ8",
+        "dimensions": {
+          "size": "12 X-Wide",
+          "color": "(101) White/White/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT9PHCK",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(003) Black/Taxi/Taxi"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH59GXRW",
+        "dimensions": {
+          "size": "13",
+          "color": "(203) Timberwolf Taupe/Taupe Dusk/Taupe Dusk"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1J8DZ1Y",
+        "dimensions": {
+          "size": "15",
+          "color": "Khaki Base/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT5H8NL",
+        "dimensions": {
+          "size": "12.5",
+          "color": "(402) Tech Blue/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D2H3R6T9",
+        "dimensions": {
+          "size": "13.5 X-Wide",
+          "color": "(101) White/White/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH5BMJM5",
+        "dimensions": {
+          "size": "13",
+          "color": "(005) Black/Anthracite/Racer Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXLZHH5",
+        "dimensions": {
+          "size": "11.5",
+          "color": "(001) Black/Anthracite/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXGGRM3",
+        "dimensions": {
+          "size": "11",
+          "color": "(103) Gravel/Matrix Green/Vapor Green"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JHP8BV",
+        "dimensions": {
+          "size": "10",
+          "color": "White/Hyper Green/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1CNB1Y5",
+        "dimensions": {
+          "size": "4.5",
+          "color": "(625) Cardinal/Cardinal/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1CPVXWG",
+        "dimensions": {
+          "size": "8",
+          "color": "(625) Cardinal/Cardinal/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH5BNN1M",
+        "dimensions": {
+          "size": "12",
+          "color": "(404) Washed Navy/Black/High Vis Yellow"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D2H4XYL9",
+        "dimensions": {
+          "size": "9.5 X-Wide",
+          "color": "(101) White/White/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXHXRT8",
+        "dimensions": {
+          "size": "10.5",
+          "color": "(102) White/Capri/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZY1DW6T",
+        "dimensions": {
+          "size": "13",
+          "color": "(104) Mod Gray/White/Team Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D2H7TQ88",
+        "dimensions": {
+          "size": "7.5 X-Wide",
+          "color": "(101) White/White/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZY3DNRV",
+        "dimensions": {
+          "size": "7",
+          "color": "(102) White/Capri/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH59L6B1",
+        "dimensions": {
+          "size": "11.5",
+          "color": "(005) Black/Anthracite/Racer Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT94YZ1",
+        "dimensions": {
+          "size": "8",
+          "color": "(402) Tech Blue/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXTCL8X",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(001) Black/Anthracite/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH59HWNV",
+        "dimensions": {
+          "size": "13",
+          "color": "(404) Washed Navy/Black/High Vis Yellow"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJTB3BFM",
+        "dimensions": {
+          "size": "11.5 X-Wide",
+          "color": "(106) Castlerock/Anthracite/Anthracite"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F4934F59",
+        "dimensions": {
+          "size": "12",
+          "color": "Midnight Navy/Midnight Navy/Solar Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DHYD1RR7",
+        "dimensions": {
+          "size": "13",
+          "color": "Mod Gray/Castlerock/Team Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXL7DJB",
+        "dimensions": {
+          "size": "15",
+          "color": "(400) Team Royal/White/Metallic Silver"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH5CCNXK",
+        "dimensions": {
+          "size": "10",
+          "color": "(005) Black/Anthracite/Racer Red"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJTCQ79V",
+        "dimensions": {
+          "size": "7 X-Wide",
+          "color": "(300) Marine Od Green/Marine Od Green/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXNMH77",
+        "dimensions": {
+          "size": "9.5",
+          "color": "(103) Gravel/Matrix Green/Vapor Green"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D2H8FW2F",
+        "dimensions": {
+          "size": "17.5 X-Wide",
+          "color": "(101) White/White/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F33XR6Q6",
+        "dimensions": {
+          "size": "15",
+          "color": "(035) Steel/Anthracite/Lumos Lime"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJT8WTC1",
+        "dimensions": {
+          "size": "9",
+          "color": "(003) Black/Taxi/Taxi"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXQ2JVJ",
+        "dimensions": {
+          "size": "12.5",
+          "color": "(100) White/Halo Gray/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXQKRBM",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(001) Black/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0F493QBX8",
+        "dimensions": {
+          "size": "11",
+          "color": "Midnight Navy/Midnight Navy/Solar Orange"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JCWHDP",
+        "dimensions": {
+          "size": "14",
+          "color": "Khaki Base/Black/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1JLGM5S",
+        "dimensions": {
+          "size": "11",
+          "color": "White/Hyper Green/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D1K4NYZG",
+        "dimensions": {
+          "size": "14",
+          "color": "White/Hyper Green/Black"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXCY4M9",
+        "dimensions": {
+          "size": "10",
+          "color": "(800) Atomic/Titan Gray/Titan Gray"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH59FQJ3",
+        "dimensions": {
+          "size": "7.5",
+          "color": "(203) Timberwolf Taupe/Taupe Dusk/Taupe Dusk"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXGNS7Y",
+        "dimensions": {
+          "size": "11.5",
+          "color": "(101) Steel/Mod Gray/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXS2NF9",
+        "dimensions": {
+          "size": "7",
+          "color": "(103) Gravel/Matrix Green/Vapor Green"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXNQL7Z",
+        "dimensions": {
+          "size": "13",
+          "color": "(001) Black/Anthracite/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0CJSZQPX3",
+        "dimensions": {
+          "size": "10.5",
+          "color": "(003) Black/Taxi/Taxi"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0D2H2G89C",
+        "dimensions": {
+          "size": "10 X-Wide",
+          "color": "(101) White/White/White"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0BZXL79X4",
+        "dimensions": {
+          "size": "12.5",
+          "color": "(800) Atomic/Titan Gray/Titan Gray"
+        },
+        "isSelected": false
+      },
+      {
+        "asin": "B0DH59DR13",
+        "dimensions": {
+          "size": "8",
+          "color": "(203) Timberwolf Taupe/Taupe Dusk/Taupe Dusk"
+        },
+        "isSelected": false
+      }
+    ],
+    "variantCount": 527,
+    "sellerName": "Orva Stores",
+    "sellerId": "A2NEM58BFPMEIL",
+    "shipsFrom": "Amazon",
+    "fulfilledByAmazon": true,
+    "deliveryInfo": "FREE delivery Sunday, December 13",
+    "offerSnapshot": {
+      "status": "success",
+      "completeness": "counts_consistent",
+      "sourceEndpoint": "/amazon/offers",
+      "observedAt": "2026-12-07T10:58:54.829Z",
+      "country": "us",
+      "postalCode": null,
+      "reportedTotal": 5,
+      "returnedCount": 6,
+      "emittedCount": 6,
+      "maxOffersPerProduct": 10,
+      "featuredOfferConsistency": "single",
+      "offers": [
+        {
+          "position": 1,
+          "sellerId": "A2NEM58BFPMEIL",
+          "sellerName": "Orva Stores",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 321036,
+          "sellerPositivePercent": 98,
+          "price": 38.99,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 38.99,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": true,
+          "featuredOffer": true,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0BZXDFGSJ"
+        },
+        {
+          "position": 2,
+          "sellerId": null,
+          "sellerName": "Amazon",
+          "sellerRating": null,
+          "sellerRatingsTotal": null,
+          "sellerPositivePercent": null,
+          "price": 35.48,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 35.48,
+          "condition": "Used - Like New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Tuesday, December 15",
+          "offerAsin": "B0BZXDFGSJ"
+        },
+        {
+          "position": 3,
+          "sellerId": null,
+          "sellerName": "Amazon",
+          "sellerRating": null,
+          "sellerRatingsTotal": null,
+          "sellerPositivePercent": null,
+          "price": null,
+          "currency": null,
+          "shippingPrice": null,
+          "landedPrice": null,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": null,
+          "offerAsin": "B0BZXDFGSJ"
+        },
+        {
+          "position": 4,
+          "sellerId": "A2NEM58BFPMEIL",
+          "sellerName": "Orva Stores",
+          "sellerRating": 5,
+          "sellerRatingsTotal": 321036,
+          "sellerPositivePercent": 98,
+          "price": 38.99,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 38.99,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": true,
+          "featuredOffer": false,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0BZXDFGSJ"
+        },
+        {
+          "position": 5,
+          "sellerId": null,
+          "sellerName": "Amazon",
+          "sellerRating": null,
+          "sellerRatingsTotal": null,
+          "sellerPositivePercent": null,
+          "price": 44.97,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 44.97,
+          "condition": "New",
+          "isNew": true,
+          "fulfilledByAmazon": false,
+          "isPrime": true,
+          "featuredOffer": false,
+          "deliveryDate": "Saturday, December 12",
+          "offerAsin": "B0BZXDFGSJ"
+        },
+        {
+          "position": 6,
+          "sellerId": "A2D3R71ZYX0Y75",
+          "sellerName": "ShoeCo.Shoe",
+          "sellerRating": 3,
+          "sellerRatingsTotal": 6396,
+          "sellerPositivePercent": 52,
+          "price": 46.79,
+          "currency": "USD",
+          "shippingPrice": 0,
+          "landedPrice": 46.79,
+          "condition": "Used - Very Good",
+          "isNew": false,
+          "fulfilledByAmazon": false,
+          "isPrime": false,
+          "featuredOffer": false,
+          "deliveryDate": "Monday, December 21",
+          "offerAsin": "B0BZXDFGSJ"
+        }
+      ],
+      "warnings": []
+    },
+    "changeStatus": "baseline",
+    "changes": [],
+    "previousObservedAt": null,
+    "dataQuality": {
+      "warnings": [
+        "ratingsCount_is_source_total_reviews"
+      ],
+      "missingFields": [],
+      "localization": "marketplace_default"
+    }
+  }
+]
